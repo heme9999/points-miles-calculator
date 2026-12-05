@@ -31,7 +31,7 @@ breadcrumbs:
 <p>Amex Membership Rewards (MR) 玩家公认的高收益途径主要集中在国际长途两舱与星空/寰宇一家航线。针对主流伙伴，本站提供了专属转点换算工具：</p>
 <ul>
   <li><strong>加拿大航空 Aeroplan（星空联盟）</strong>：基础 1:1 转点，无燃油附加费，支持 5,000 点中途停留。使用我们的 <a href="/transfer/amex-to-aeroplan/">Amex 转加航 Aeroplan 专属换算器 →</a> 精确计算可得里程与加赠收益。</li>
-  <li><strong>国泰航空亚洲万里通 Asia Miles（寰宇一家）</strong>：基础 1:1 转点，锁定亚太及中美越洋商务舱。使用我们的 <a href="/transfer/amex-to-cathay-asia-miles/">Amex 转国泰亚万专属换算器 →</a> 计算转点到账数量与起转门槛。</li>
+  <li><strong>国泰航空亚洲万里通 Asia Miles（寰宇一家）</strong>：按 5:4 转点（1,000 积分 = 800 里程），锁定亚太及中美越洋商务舱。使用我们的 <a href="/transfer/amex-to-cathay-asia-miles/">Amex 转国泰亚万专属换算器 →</a> 计算转点到账数量与起转门槛。</li>
   <li><strong>全日空 ANA Mileage Club</strong>：中美往返商务舱极具性价比，但需注意转点通常需要 2–3 个工作日且不支持单程兑换。</li>
   <li><strong>英国航空 / 卡塔尔航空 Avios</strong>：兑换北美境内短途美航/阿拉斯加航班或卡航 Qsuite 两舱。</li>
 </ul>
