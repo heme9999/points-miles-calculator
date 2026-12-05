@@ -158,7 +158,7 @@ breadcrumbs:
       $('outCode').textContent = bonus > 0 ? `RATIO 4:3 (${multiplier.toFixed(2)}x)` : 'RATIO 4:3 (0.75)';
 
       if (remainder > 0) {
-        $('outNote').textContent = `Transferred ${transferable.toLocaleString('en-US')} miles at 4:3 base (effective ${multiplier.toFixed(2)}x). ${remainder.toLocaleString('en-US')} miles remain in Capital One (increments of 1,000).`;
+        $('outNote').textContent = `Transferred ${transferable.toLocaleString('en-US')} miles at 4:3 base (effective ${multiplier.toFixed(2)}x). ${remainder.toLocaleString('en-US')} miles remain in Capital One (1,000-mile minimum is official; 1,000-mile steps are an estimate, as Capital One does not publish the increment, so check your account).`;
       } else {
         $('outNote').textContent = `Transferred all ${transferable.toLocaleString('en-US')} miles at 4:3 base (effective ${multiplier.toFixed(2)}x). 0 miles remaining.`;
       }

@@ -154,7 +154,7 @@ breadcrumbs:
       $('outValue').textContent = '¥' + estCny.toLocaleString('zh-CN');
 
       if (remainder > 0) {
-        $('outNote').textContent = `按 4:3 比例转出 ${transferable.toLocaleString('zh-CN')} 里程。账户剩余 ${remainder.toLocaleString('zh-CN')} 点零头（起转与步长为 1,000 点）。`;
+        $('outNote').textContent = `按 4:3 比例转出 ${transferable.toLocaleString('zh-CN')} 里程。账户剩余 ${remainder.toLocaleString('zh-CN')} 点零头（起转 1,000 点为官方规则；步长按 1,000 点估算，官方未公布，以 Capital One 后台为准）。`;
       } else {
         $('outNote').textContent = `全部 ${transferable.toLocaleString('zh-CN')} 点全额按 4:3 转出。账户无零头残留。`;
       }

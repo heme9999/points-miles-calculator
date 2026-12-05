@@ -19,7 +19,7 @@ breadcrumbs:
 <div class="callout">
   <strong>Editorial Disclaimer:</strong> Loyalty points and miles do not have a fixed, legal cash value. The valuations below are editorial estimates based on industry consensus and real-world redemption data.
 </div>
-<p>The generally accepted baseline value for Marriott Bonvoy is around <strong>0.84¢ per point</strong>.</p>
+<p>Our baseline value for Marriott Bonvoy is <strong>0.8¢ per point</strong>, within the 0.7¢–0.84¢ range published by OMAAT and TPG (see sources below).</p>
 <p>When you actually redeem your points, the value you get (Cents Per Point, or CPP) will fall into one of three categories:</p>
 <ul>
   <li><strong>Poor Redemptions (Below Baseline)</strong>: This usually happens when redeeming points for statement credits, merchandise (like Apple products), or off-peak economy flights that are already very cheap in cash.</li>
