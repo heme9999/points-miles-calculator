@@ -1,0 +1,5 @@
+# Commits skipped when computing sitemap <lastmod> / JSON-LD dateModified
+# from git history (see .eleventy.js). Only list commits that change no
+# page content: pure metadata cleanup, mass reformatting, etc.
+# One full or abbreviated hash per line.
+bdf5a9fd1139  # chore(lastmod): drop stale front-matter dates (metadata only)

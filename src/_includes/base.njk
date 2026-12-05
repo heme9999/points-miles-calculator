@@ -78,6 +78,10 @@
       "headline": "{{ title | safe }}",
       "url": "{{ site.url }}{{ page.url }}",
       "description": "{{ description or site.description }}"
+      {% set gitModified = page.inputPath | gitLastmod %}
+      {% if gitModified %}
+      ,"dateModified": "{{ gitModified }}"
+      {% endif %}
       {% if schemaType == 'WebApplication' %}
       ,"applicationCategory": "FinanceApplication",
       "operatingSystem": "All"
@@ -92,13 +96,22 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "{{ site.url }}{{ page.url }}"
-      },
+      }
       {% if datePublished %}
-      "datePublished": "{{ datePublished }}",
+      ,"datePublished": "{{ datePublished }}"
       {% endif %}
-      "dateModified": "{{ dateModified | default(page.date.toISOString()) }}"
       {% endif %}
     }
+    {% if showFactCheck %}
+    ,{
+      "@type": "WebPage",
+      "@id": "{{ site.url }}{{ page.url }}",
+      "url": "{{ site.url }}{{ page.url }}",
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "lastReviewed": "{{ factCheck.lastFactChecked }}",
+      "reviewedBy": { "@id": "{{ site.url }}/#organization" }
+    }
+    {% endif %}
   ]
 }
 </script>
