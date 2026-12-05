@@ -155,7 +155,7 @@ async function runTests() {
     { path: '/en/calculators/points-to-miles-converter/', expectedH1: 'Points to Miles Converter', expectedTitle: "Points to Miles Converter 2026 — Exact Miles You'll Get" },
     { path: '/calculators/points-to-miles-converter/', expectedH1: '积分转航空里程换算器', expectedTitle: '积分转航空里程换算器｜计算转点比例与加赠里程 | 里程账' },
     { path: '/', expectedH1: 'Points and Miles Calculators', expectedTitle: 'Points and Miles Calculators – Free Award Value Tools' },
-    { path: '/en/calculators/points-to-dollars/', expectedH1: 'Miles to Dollars Calculator', expectedTitle: 'Miles to Dollars Calculator – Estimate Mile Value' },
+    { path: '/en/calculators/points-to-dollars/', expectedH1: 'Points & Miles to Dollars Calculator', expectedTitle: 'Points & Miles to Dollars – Points Value Calculator' },
     { path: '/en/calculators/points-vs-cash/', expectedH1: 'Points vs Cash Calculator', expectedTitle: 'Points vs Cash Calculator | Points & Miles Calculator' },
     { path: '/en/calculators/trip-cost-after-points/', expectedH1: 'Trip Cost After Points Calculator', expectedTitle: 'Trip Cost After Points Calculator | Points & Miles Calculator' },
     { path: '/en/calculators/cents-per-point/', expectedH1: 'Cents Per Point (CPP) Calculator', expectedTitle: 'Cents Per Point Calculator – Calculate CPP for Any Award' },
