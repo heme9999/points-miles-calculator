@@ -29,7 +29,8 @@ async function runTests() {
   console.log('=== Starting Phase 9.2.1 Gatekeeper Tests ===\n');
 
   let failures = 0;
-  const todayStr = new Date().toISOString().slice(0, 10);
+  // Newest commit date as git records it (local TZ); UTC 'today' lags after local midnight.
+  const todayStr = require('child_process').execSync('git log -1 --format=%as', { cwd: __dirname }).toString().trim();
 
   // 1. Robots.txt
   console.log('--- 1. Robots.txt Verification ---');
