@@ -4,6 +4,7 @@ title: 积分里程决策计算工具箱 | 玩转常旅客与信用卡积分
 description: 帮助常旅客完成积分价值计算、银行与航司里程换算、以及用分还是付现的科学决策。覆盖主流信用卡、航空与酒店常客计划。
 schemaType: WebApplication
 eyebrow: 里程账 · 工具 01
+showFactCheck: true
 ---
 <h1>积分与里程决策计算工具箱</h1>
 <p class="sub">一站式解决积分价值估算、转点里程换算与“用分还是付现”对比决策，让每次出行兑出更高真实价值。</p>
@@ -204,7 +205,7 @@ eyebrow: 里程账 · 工具 01
 </section>
 
 <section class="valuation-table-section" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
-  <h2>主流积分与里程基准估值表（2026年11月审核）</h2>
+  <h2>主流积分与里程基准估值表（{{ factCheck.lastFactChecked | monthYear('zh') }}审核）</h2>
   <p class="section-sub">基于常规兑换中位数与真实市场交易数据得出的行业参考基准，拒绝虚高宣传：</p>
   <div class="responsive-table-wrapper">
     <table class="responsive-table">
@@ -401,7 +402,7 @@ eyebrow: 里程账 · 工具 01
     </details>
   </div>
 
-  <p class="disclaimer" style="margin-top: 20px; font-size: 0.9em; color: #64748b;"><em>最后事实审核：2026年9月。免责声明：本站提供的估值与计算结果仅供参考，不构成任何财务建议。</em></p>
+  <p class="disclaimer" style="margin-top: 20px; font-size: 0.9em; color: #64748b;"><em>最后事实审核：{{ factCheck.lastFactChecked | monthYear('zh') }}。免责声明：本站提供的估值与计算结果仅供参考，不构成任何财务建议。</em></p>
 </article>
 
 <div class="reads">
