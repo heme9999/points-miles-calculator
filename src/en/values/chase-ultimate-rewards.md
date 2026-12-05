@@ -5,8 +5,6 @@ seoTitle: "Chase Points Value: How Much Are UR Points Worth?"
 description: Estimate Chase Ultimate Rewards points value by redemption method, including cash back, Chase Travel, Points Boost and transfer partners.
 schemaType: Article
 eyebrow: Valuations
-lastModified: "2026-11-07"
-dateModified: "2026-11-07"
 breadcrumbs:
   - name: Points Valuations
     url: /en/values/

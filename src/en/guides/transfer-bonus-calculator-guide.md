@@ -3,8 +3,6 @@ layout: base.njk
 title: How to Maximize Points Transfer Bonuses
 description: Learn how points transfer bonuses work. Understand base ratios, minimum increments, one-way transfers, and how to maximize bonus promotions.
 schemaType: Article
-lastModified: "2026-10-13"
-dateModified: "2026-10-13"
 breadcrumbs:
   - name: Guides
     url: /en/guides/

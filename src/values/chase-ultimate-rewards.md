@@ -4,8 +4,6 @@ title: Chase Ultimate Rewards (UR) 积分估值与使用攻略
 description: 深度解析大通银行 Chase Ultimate Rewards (UR) 积分的市场估值、最佳转点兑换方式以及避坑指南。
 schemaType: Article
 eyebrow: 里程账 · 估值分析
-lastModified: "2026-11-07"
-dateModified: "2026-11-07"
 breadcrumbs:
   - name: 积分估值
     url: /values/

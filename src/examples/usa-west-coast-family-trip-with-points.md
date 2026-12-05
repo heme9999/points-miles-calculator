@@ -4,7 +4,6 @@ title: "一家三口美国西海岸10天积分旅行真实预算案例分析"
 description: "深度解析一家三口前往美国加州与西海岸10天旅行，如何利用航空里程兑换跨洋机票、酒店积分抵扣住宿，并计算实际自付现金、节省比例与单点价值 (CPP)。"
 schemaType: Article
 eyebrow: 里程账 · 案例 04
-lastModified: "2026-08-24"
 breadcrumbs:
   - name: 案例分析
     url: /examples/

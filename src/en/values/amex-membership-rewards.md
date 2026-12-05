@@ -6,8 +6,6 @@ description: Estimate the value of Amex Membership Rewards points across cash, t
 schemaType: Article
 eyebrow: Valuations
 datePublished: "2026-08-11"
-dateModified: "2026-10-03"
-lastModified: "2026-10-03"
 breadcrumbs:
   - name: Points Valuations
     url: /en/values/

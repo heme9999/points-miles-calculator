@@ -4,7 +4,6 @@ title: "一家三口日本东京与关西7天积分旅行预算案例分析"
 description: "详细测算一家三口日本7天旅行，利用短途航空里程兑换中日往返机票、酒店积分兑换东京与京都住宿，计算真实自付现金、节省金额与兑换CPP。"
 schemaType: Article
 eyebrow: 里程账 · 案例 05
-lastModified: "2026-08-24"
 breadcrumbs:
   - name: 案例分析
     url: /examples/

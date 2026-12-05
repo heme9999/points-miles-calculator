@@ -4,7 +4,6 @@ title: "US West Coast 10-Day Family Trip Budget Case Study with Points"
 description: "Detailed case study of a family of three traveling to California for 10 days, applying airline miles and hotel points to reduce cash outlay and maximize redemption value (CPP)."
 schemaType: Article
 eyebrow: Case Study · 04
-lastModified: "2026-08-24"
 breadcrumbs:
   - name: Examples
     url: /en/examples/

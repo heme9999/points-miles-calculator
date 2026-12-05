@@ -3,8 +3,6 @@ layout: base.njk
 title: "Points vs Cash: Should I Use Points or Pay Cash?"
 description: A complete decision framework for choosing between points and cash. Learn about CPP, taxes, forgone value, and flexibility with real examples.
 schemaType: Article
-lastModified: "2026-10-13"
-dateModified: "2026-10-13"
 breadcrumbs:
   - name: Guides
     url: /en/guides/

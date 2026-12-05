@@ -4,7 +4,6 @@ title: "Japan 7-Day Family Vacation Budget Case Study with Points"
 description: "Realistic budget analysis for a family of three visiting Tokyo and Kyoto for 7 days, redeeming airline miles for flights and hotel points for lodging to cut cash costs."
 schemaType: Article
 eyebrow: Case Study · 05
-lastModified: "2026-08-24"
 breadcrumbs:
   - name: Examples
     url: /en/examples/

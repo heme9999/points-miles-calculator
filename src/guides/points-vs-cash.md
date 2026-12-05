@@ -3,8 +3,6 @@ layout: base.njk
 title: 积分还是现金：我应该用积分还是现金支付？
 description: 关于如何决定是用积分还是现金预订机票和酒店的完整指南。了解CPP计算方法、税费、机会成本等。
 schemaType: Article
-lastModified: "2026-10-13"
-dateModified: "2026-10-13"
 breadcrumbs:
   - name: Guides
     url: /guides/

@@ -3,8 +3,6 @@ layout: base.njk
 title: 积分转点奖励计算指南
 description: 了解信用卡积分转点奖励的运作方式、基础比例、最小转点单位，以及如何最大化 15%、20%、25% 和 30% 的转点奖励。
 schemaType: Article
-lastModified: "2026-10-13"
-dateModified: "2026-10-13"
 breadcrumbs:
   - name: Guides
     url: /guides/
