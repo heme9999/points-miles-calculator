@@ -349,10 +349,16 @@ async function runTests() {
     const hreflangEn = doc.querySelector('link[rel="alternate"][hreflang="en"]')?.getAttribute('href');
     const hreflangDefault = doc.querySelector('link[rel="alternate"][hreflang="x-default"]')?.getAttribute('href');
     const isEnglishOnlyPage = path === '/en/transfer/chase-to-hyatt/';
+    const isChineseOnlyPage = path === '/blog/zhaohang-jifen-huan-licheng/';
 
     if (isEnglishOnlyPage) {
       if (hreflangZh || !hreflangEn || !hreflangDefault) {
         console.error(`ERROR: Invalid englishOnly hreflang tags at ${path}`);
+        failures++;
+      }
+    } else if (isChineseOnlyPage) {
+      if (!hreflangZh || hreflangEn || !hreflangDefault) {
+        console.error(`ERROR: Invalid zhOnly hreflang tags at ${path}`);
         failures++;
       }
     } else if (!hreflangZh || !hreflangEn || !hreflangDefault) {

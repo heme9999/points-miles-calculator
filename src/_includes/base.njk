@@ -29,7 +29,9 @@
 {% if not englishOnly %}
 <link rel="alternate" hreflang="zh-CN" href="{{ zhUrl }}">
 {% endif %}
-{% if not zhOnly %}
+{% if zhOnly %}
+<link rel="alternate" hreflang="x-default" href="{{ zhUrl }}">
+{% else %}
 <link rel="alternate" hreflang="en" href="{{ enUrl }}">
 <link rel="alternate" hreflang="x-default" href="{{ enUrl }}">
 {% endif %}
