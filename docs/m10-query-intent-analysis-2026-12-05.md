@@ -32,9 +32,9 @@
 
 | 页面 | 28 天展示 / 排名 / 点击 | 可能拿展示的查询（推断） | 标题与描述是否对得上 | 建议 |
 |---|---|---|---|---|
-| `/` 中文首页 | 1,930 / 6.3 / 0 | B 类「里程成本计算」「往返里程计算」等 + A1「积分兑换计算」类 | 对积分价值意图对得上；对距离数学意图错配（属于对方意图问题） | 改描述（草稿 1），Title/H1 不动（M9） |
-| `/calculators/points-to-miles-converter/` | 1,546 / 6.4 / 0 | B 类「多次往返里程计算」「英里里程计算」「里程与时间换算」 | 「里程换算器」字面撞上距离换算 | 改描述强调「信用卡积分→航空里程」（草稿 2） |
-| `/calculators/points-to-dollars/` | 1,268 / 6.1 / 0 | B 类「里程成本计算」#1.2、「里程费用估算」「里程补贴计算」 | 「里程…价值计算器」撞上驾驶里程成本 | 改描述突出「积分值多少钱 / 人民币」（草稿 3） |
+| `/` 中文首页 | 1,930 / 6.3 / 0 | B 类「里程成本计算」「往返里程计算」等 + A1「积分兑换计算」类 | 对积分价值意图对得上；对距离数学意图错配（属于对方意图问题） | 不改（草稿 1 已弃用） |
+| `/calculators/points-to-miles-converter/` | 1,546 / 6.4 / 0 | B 类「多次往返里程计算」「英里里程计算」「里程与时间换算」 | 「里程换算器」字面撞上距离换算 | 不改（草稿 2 已弃用） |
+| `/calculators/points-to-dollars/` | 1,268 / 6.1 / 0 | B 类「里程成本计算」#1.2、「里程费用估算」「里程补贴计算」 | 「里程…价值计算器」撞上驾驶里程成本 | 不改（草稿 3 已弃用） |
 | `/en/calculators/points-to-dollars/` | 1,275 / 7.9 / 0 | 隐藏查询为主；可见的有「miles to dollars calculator」#72、「how much is 1000 air miles worth」 | 基本对得上 | 可选：描述加「how much are X miles worth」句式（草稿 4） |
 | `/en/values/chase-ultimate-rewards/` | 986 / 11.2 / 0 | 隐藏查询为主 | 对得上（「Chase points value」） | 不改；属于排名问题（第 2 页顶部） |
 | `/en/calculators/points-to-miles-converter/` | 293 / 7.2 / 2 | — | 对得上，CTR 0.68% 全站最好 | 不改 |
@@ -44,17 +44,7 @@
 
 > 每条都只写页面实际具备的功能。英文描述 ≤155 字符，中文 ≤80 字左右。
 
-**草稿 1 — `/`（中文首页，只改 description）**
-- 现：帮助常旅客完成积分价值计算、银行与航司里程换算、以及用分还是付现的科学决策。覆盖主流信用卡、航空与酒店常客计划。
-- 拟：信用卡积分与航空里程兑换计算器：算积分值多少钱、积分转里程能到账多少、扣除税费手续费后每点价值（CPP），判断用积分还是付现金更划算。
-
-**草稿 2 — `/calculators/points-to-miles-converter/`（只改 description）**
-- 现：准确计算信用卡积分转入航空里程的最终结果。自动处理转点比例、加赠活动和转点步长限制，帮助您精确规划积分兑换。
-- 拟：信用卡积分转航空里程计算：输入银行积分，按官方转点比例、加赠活动与最低转点步长，算出实际到账的常旅客里程，转点前先核对。
-
-**草稿 3 — `/calculators/points-to-dollars/`（只改 description）**
-- 现：将航空里程和信用卡积分换算为现金价值（美元或人民币）。基于0.6、1.2、1.5、2.0 CPP估值情景测算资产规模与兑现参考。
-- 拟：航空里程和信用卡积分值多少钱？输入余额，按 0.6–2.0 美分/点（CPP）估值情景换算成人民币或美元，评估兑换与转点是否划算。
+**草稿 1–3（中文首页、中文转点换算器、中文积分价值计算器）：用户 2026-12-05 决定不采用，已删除。中文页面本身保持不动。**
 
 **草稿 4 — `/en/calculators/points-to-dollars/`（可选，只改 description）**
 - 现：Estimate the travel value of airline miles in seconds. Enter your mileage balance and value per mile to compare low, typical, and high redemption scenarios.
@@ -63,7 +53,9 @@
 **草稿 5 — `/en/compare/capital-one-vs-chase/`（改 Title + description；不在 M10 原列的 5 页内，属附加发现）**
 - 现 Title：Capital One Miles vs Chase Ultimate Rewards | Points & Miles Calculator
 - 拟 Title：Capital One vs Chase Points: Which Are Worth More?（50 字符）
-- 描述需先读页面正文再定稿，确认后补写。
+- 现描述：Which travel rewards program is better? Compare Capital One Miles and Chase Ultimate Rewards covering earning structures, travel portals, and transfer partners.
+- 拟描述（按正文小节写：Earning Structures / Travel Portals / Transfer Partner Overlaps / Verdict）：Capital One vs Chase points compared: flat 2x earning vs bonus categories, 1¢ travel portal value, Points Boost, shared transfer partners and a verdict.（152 字符）
+- 只改 Title 与描述；H1 是否同步改为 "Capital One vs Chase Points" 另行确认。
 
 ## 5. 需补的数据（可选，能把推断变成实证）
 
