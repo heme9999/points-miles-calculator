@@ -4,7 +4,7 @@ title: Points to Miles & Award Calculators
 description: Free suite of points and miles calculators to compare points vs cash, convert miles to dollars, and calculate cents per point for smarter redemptions.
 schemaType: WebApplication
 eyebrow: Tools · 01
-lastModified: "2026-10-13"
+showFactCheck: true
 ---
 <h1>Points and Miles Calculators</h1>
 <p class="sub">Compare points vs cash, convert miles to dollars, and evaluate award redemptions across major airlines and hotel loyalty programs.</p>
@@ -196,7 +196,7 @@ lastModified: "2026-10-13"
 </section>
 
 <section class="valuation-table-section" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
-  <h2>Baseline Program Valuations (Audited: November 2026)</h2>
+  <h2>Baseline Program Valuations (Audited: {{ factCheck.lastFactChecked | monthYear }})</h2>
   <p class="section-sub">Reference cents-per-point (CPP) baselines based on real redemption data and median utility across major flexible rewards currencies, airline miles, and hotel programs:</p>
   <div class="responsive-table-wrapper">
     <table class="responsive-table">
@@ -363,7 +363,7 @@ lastModified: "2026-10-13"
     <li><strong>Calculate bank points needed for a target award flight</strong>: When you know the exact miles needed for an award seat, use the <a href="/en/calculators/transfer-bonus/">Transfer Bonus Calculator</a> to reverse-calculate the minimum bank points to transfer.</li>
     <li><strong>Find the exact redemption rate</strong>: Use the <a href="/en/calculators/cents-per-point/">Cents Per Point Calculator</a> to calculate the precise CPP of any booking.</li>
   </ul>
-  <p class="disclaimer" style="margin-top: 20px; font-size: 0.9em; color: #64748b;"><em>Last Fact-Checked: September 2026. Editorial Disclaimer: Valuations and calculations are estimates for educational purposes and do not constitute financial advice.</em></p>
+  <p class="disclaimer" style="margin-top: 20px; font-size: 0.9em; color: #64748b;"><em>Last Fact-Checked: {{ factCheck.lastFactChecked | monthYear }}. Editorial Disclaimer: Valuations and calculations are estimates for educational purposes and do not constitute financial advice.</em></p>
 </article>
 
 <div class="reads">
