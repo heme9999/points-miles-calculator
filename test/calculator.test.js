@@ -1421,7 +1421,9 @@ test('Blog, Contact, About, and Fact-Check Regression Suite', async (t) => {
     const expected = {
       '/en/blog/yazhouwanlitong-licheng-jiazhi/': '/en/blog/asia-miles-value/',
       '/en/blog/xinyongka-jifen-zhuan-yazhouwanlitong/': '/en/blog/credit-cards-that-transfer-to-asia-miles/',
-      '/en/blog/zhaohang-jifen-huan-licheng/': '/blog/zhaohang-jifen-huan-licheng/'
+      '/en/blog/zhaohang-jifen-huan-licheng/': '/blog/zhaohang-jifen-huan-licheng/',
+      '/en/calculators/points-value/': '/en/calculators/points-to-dollars/',
+      '/calculators/points-value/': '/calculators/points-to-dollars/'
     };
     const sitemapXml = fs.readFileSync(path.resolve(__dirname, '../_site/sitemap.xml'), 'utf8');
     for (const [from, to] of Object.entries(expected)) {
@@ -1452,7 +1454,9 @@ test('Blog, Contact, About, and Fact-Check Regression Suite', async (t) => {
     const locs = sitemapXml.match(/<loc>/g) || [];
     const lastmods = [...sitemapXml.matchAll(/<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/g)].map(m => m[1]);
     assert.strictEqual(lastmods.length, locs.length, 'Every <url> must carry a <lastmod>');
-    const today = new Date().toISOString().slice(0, 10);
+    // Upper bound = newest commit date as git records it (author's local TZ), not UTC today,
+    // otherwise commits made after local midnight but before UTC midnight fail.
+    const today = require('child_process').execSync('git log -1 --format=%as', { cwd: path.resolve(__dirname, '..') }).toString().trim();
     for (const d of lastmods) assert.ok(d >= '2026-08-08' && d <= today, `lastmod ${d} must lie within repo history`);
   });
 });

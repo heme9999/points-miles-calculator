@@ -18,5 +18,8 @@
 
 # 2026-12-05: points-value calculator was never built; the intent is served by
 # the miles/points-to-dollars calculator. Catches typed links and audit tools.
+# zh path added 2026-12-06 to mirror the EN rule.
 /en/calculators/points-value/ /en/calculators/points-to-dollars/ 301
 /en/calculators/points-value /en/calculators/points-to-dollars/ 301
+/calculators/points-value/ /calculators/points-to-dollars/ 301
+/calculators/points-value /calculators/points-to-dollars/ 301
