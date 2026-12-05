@@ -1870,7 +1870,7 @@ test('Phase 9.12.1: HTML Injection Defense, MinTransfer Floor Step Validation, U
     assert.ok(capOneEva, 'capone-us-eva preset must exist');
     assert.strictEqual(capOneEva.incrementVerified, false, 'capone-us-eva incrementVerified must be false since public terms do not confirm step');
     assert.strictEqual(capOneEva.increment, 1000, 'capone-us-eva must not auto-apply unverified 100 increment as officially confirmed');
-    assert.ok(capOneEva.fieldStatusZh.includes('未知/待核实') && capOneEva.fieldStatusZh.includes('演示假设'), 'capone-us-eva ZH fieldStatus must explicitly mark increment as 未知/待核实 and 演示假设');
+    assert.ok(capOneEva.fieldStatusZh.includes('未知/待核实') && capOneEva.fieldStatusZh.includes('示例假设'), 'capone-us-eva ZH fieldStatus must explicitly mark increment as 未知/待核实 and 示例假设');
     assert.ok(capOneEva.fieldStatusEn.includes('Unknown / Unverified') && capOneEva.fieldStatusEn.includes('illustrative assumption'), 'capone-us-eva EN fieldStatus must explicitly mark increment as Unknown / Unverified and illustrative assumption');
   });
 });

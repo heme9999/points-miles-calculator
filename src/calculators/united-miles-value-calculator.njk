@@ -14,7 +14,7 @@ breadcrumbs:
 <p class="sub">测算美联航（United MileagePlus）里程的潜在旅行购买力。选择基准估值情景或输入自定义单点价值，评估您的里程资产规模。</p>
 
 <div class="direct-answer" id="directAnswerBox">
-  美联航（United MileagePlus）里程采用动态里程定价机制，没有固定的官方现金兑现价值。为便于旅行预算测算，本计算器提供每里 1.0 至 1.5 美分的估值示例。这些数值是本站用于演示的建模假设，不是美联航官方估值、实时奖励票价格或保证兑换价值。计算旅行价值的公式为：里程余额 × 每里估值(美分) ÷ 100。实际单次兑换价值取决于具体航班的动态定价与税费。
+  美联航（United MileagePlus）里程采用动态里程定价机制，没有固定的官方现金兑现价值。为便于旅行预算测算，本计算器提供每里 1.0 至 1.5 美分的估值示例。这些数值是本站用于示例的建模假设，不是美联航官方估值、实时奖励票价格或保证兑换价值。计算旅行价值的公式为：里程余额 × 每里估值(美分) ÷ 100。实际单次兑换价值取决于具体航班的动态定价与税费。
 </div>
 
 <div class="currency-selector" style="margin-bottom: 20px; text-align: right; display: flex; justify-content: flex-end; align-items: center; gap: 10px;">
@@ -46,7 +46,7 @@ breadcrumbs:
   <div class="field" id="fieldFx" style="display: none;">
     <label for="fxRate">美元兑人民币汇率假设<span class="hint" id="hintFx">1 USD = ? CNY</span></label>
     <input type="number" id="fxRate" value="7.0" min="0.1" max="20" step="0.01" inputmode="decimal" aria-describedby="hintFx unitFx">
-    <div class="unit" id="unitFx">默认汇率仅用于换算演示，请按实际需求调整</div>
+    <div class="unit" id="unitFx">默认汇率仅用于换算示例，请按实际需求调整</div>
   </div>
 
   <div class="field">
@@ -124,8 +124,8 @@ breadcrumbs:
     <p>账户积累了 80,000 美联航里程，用于兑换中美或跨大西洋单程 Polaris 商务舱。按高价值兑换情景 1.5 美分/里测算：</p>
     <ul>
       <li><strong>里程余额：</strong> 80,000 美联航里程</li>
-      <li><strong>估值假设：</strong> 1.5 美分/里（按 1 USD = 7.0 CNY 演示汇率假设约合 ¥0.105/里）</li>
-      <li><strong>计算过程：</strong> <code>80,000 里程 × (1.5¢ ÷ 100) = $1,200</code>（按 1 USD = 7.0 CNY 演示汇率假设约合人民币 ¥8,400）</li>
+      <li><strong>估值假设：</strong> 1.5 美分/里（按 1 USD = 7.0 CNY 参考汇率假设约合 ¥0.105/里）</li>
+      <li><strong>计算过程：</strong> <code>80,000 里程 × (1.5¢ ÷ 100) = $1,200</code>（按 1 USD = 7.0 CNY 参考汇率假设约合人民币 ¥8,400）</li>
       <li><strong>测算旅行价值：</strong> <strong>$1,200</strong>（或约 ¥8,400）</li>
     </ul>
     <p><em>每里 1.5 美分仅为用户选择的估值示例，并非美联航官方兑换比率。高级舱现金票价可能较高，但合理的比较基准应是用户实际愿意支付的票价，并扣除奖励票税费。</em></p>

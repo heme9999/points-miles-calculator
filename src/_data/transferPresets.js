@@ -17,7 +17,7 @@ module.exports = [
     eligibilityVerified: true,
     targetProgramZh: "美联航 United MileagePlus",
     targetProgramEn: "United MileagePlus",
-    eligibilityZh: "仅限具备转点权限的美版 Chase UR 卡种（官方指南明确列出：Chase Sapphire Preferred®、Sapphire Reserve®、Ink Business Preferred®）；每次转点须按 1,000 分的整数倍进行。注：该公开教育指南列出了美联航合作伙伴及 1,000 分递增规则，但未在公开正文印出 1:1 数字，1:1 为预填演示假设，请以登录奖励后台实时显示为准。",
+    eligibilityZh: "仅限具备转点权限的美版 Chase UR 卡种（官方指南明确列出：Chase Sapphire Preferred®、Sapphire Reserve®、Ink Business Preferred®）；每次转点须按 1,000 分的整数倍进行。注：该公开教育指南列出了美联航合作伙伴及 1,000 分递增规则，但未在公开正文印出 1:1 数字，1:1 为预填示例假设，请以登录奖励后台实时显示为准。",
     eligibilityEn: "Requires an eligible US Chase Ultimate Rewards® card (official guide explicitly lists Sapphire Preferred®, Sapphire Reserve®, Ink Business Preferred®); points must be transferred in increments of 1,000. Note: The public Chase guide confirms United MileagePlus® partnership and 1,000-point increments, while the 1:1 numeric ratio is pre-filled as an illustrative assumption—verify the live ratio in your logged-in portal.",
     sourceUrl: "https://www.chase.com/personal/credit-cards/education/basics/how-to-transfer-chase-ultimate-rewards-points",
     sourceNameZh: "Chase 官方指南：How to Transfer Chase Ultimate Rewards® Points",
@@ -25,7 +25,7 @@ module.exports = [
     partnerSourceUrl: null,
     partnerSourceNameZh: null,
     partnerSourceNameEn: null,
-    fieldStatusZh: "适用卡种与伙伴：已核实｜最低起转 1,000 与步长 1,000：已核实（原文“transferred in increments of 1,000”）｜基础比例 1:1：待核实（公开指南未印出具体比率数字，1:1 为演示假设，请以奖励后台为准）",
+    fieldStatusZh: "适用卡种与伙伴：已核实｜最低起转 1,000 与步长 1,000：已核实（原文“transferred in increments of 1,000”）｜基础比例 1:1：待核实（公开指南未印出具体比率数字，1:1 为示例假设，请以奖励后台为准）",
     fieldStatusEn: "Eligible Cards & Partner: Verified | Min Transfer 1,000 & Increment 1,000: Verified ('increments of 1,000') | Ratio 1:1: Unverified in public guide (Pre-filled as illustrative assumption; confirm live rate in portal)",
     lastVerified: "2026-10-13"
   },
@@ -107,7 +107,7 @@ module.exports = [
     eligibilityVerified: true,
     targetProgramZh: "长荣航空",
     targetProgramEn: "EVA Air",
-    eligibilityZh: "适用于美版 Capital One Miles 旅行积分卡。Capital One 官方指南明确支持：最低起转量为 1,000 miles（“must have at least 1,000 Capital One rewards miles”），且长荣航空（EVA Air）采用 2:1.5 比例（即 4:3，“1,000 Capital One miles convert to 750 miles”）。超过 1,000 分后的递增步长在公开指南中未列明，此处预填的 1,000 步长仅为演示假设，并非官方确认值。",
+    eligibilityZh: "适用于美版 Capital One Miles 旅行积分卡。Capital One 官方指南明确支持：最低起转量为 1,000 miles（“must have at least 1,000 Capital One rewards miles”），且长荣航空（EVA Air）采用 2:1.5 比例（即 4:3，“1,000 Capital One miles convert to 750 miles”）。超过 1,000 分后的递增步长在公开指南中未列明，此处预填的 1,000 步长仅为示例假设，并非官方确认值。",
     eligibilityEn: "Applies to eligible US Capital One travel rewards cards. Capital One's official guide explicitly confirms the 1,000-mile minimum transfer ('must have at least 1,000 Capital One rewards miles') and EVA Air's 2:1.5 (4:3) ratio ('1,000 Capital One miles convert to 750 miles'). The step increment above 1,000 is not stated in the public guide; the pre-filled 1,000 increment is an illustrative assumption only, not an officially confirmed value.",
     sourceUrl: "https://www.capitalone.com/learn-grow/money-management/venture-miles-transfer-partnerships/",
     sourceNameZh: "Capital One 官方指南：Capital One Miles Transfer Partners",
@@ -115,7 +115,7 @@ module.exports = [
     partnerSourceUrl: null,
     partnerSourceNameZh: null,
     partnerSourceNameEn: null,
-    fieldStatusZh: "基础比例 2:1.5 / 1,000:750 (4:3)：已核实｜最低起转 1,000：已核实｜最小步长：未知/待核实（公开指南未列明步长，预填 1,000 仅为演示假设，切勿视为官方确认值；请以奖励后台实时显示规则为准）",
+    fieldStatusZh: "基础比例 2:1.5 / 1,000:750 (4:3)：已核实｜最低起转 1,000：已核实｜最小步长：未知/待核实（公开指南未列明步长，预填 1,000 仅为示例假设，切勿视为官方确认值；请以奖励后台实时显示规则为准）",
     fieldStatusEn: "Ratio 2:1.5 / 1,000:750 (4:3): Verified | Min Transfer 1,000: Verified | Increment: Unknown / Unverified publicly (1,000 is an illustrative assumption only, not an officially confirmed value; check live portal)",
     lastVerified: "2026-10-13"
   }
