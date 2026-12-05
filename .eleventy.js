@@ -1,6 +1,11 @@
 module.exports = function(eleventyConfig) {
   // Pass through files
   eleventyConfig.addPassthroughCopy("src/assets");
+  eleventyConfig.addPassthroughCopy({
+    "src/favicon.svg": "favicon.svg",
+    "src/favicon.ico": "favicon.ico",
+    "src/apple-touch-icon.png": "apple-touch-icon.png"
+  });
 
   // Filter for reliable lastmod dates in YYYY-MM-DD
   eleventyConfig.addFilter("formatLastmod", function(dateVal) {
