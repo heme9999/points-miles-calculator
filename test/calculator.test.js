@@ -1141,9 +1141,9 @@ test('Phase 9.11.2: United CNY Initialization, Collapsible Help, Button Accessib
 
   await t.test('F. Homepage Task Card & Verdict Phrasing', () => {
     // EN homepage task card
-    assert.ok(enHomeHtml.includes('Convert miles to dollars'), 'EN home must contain Convert miles to dollars');
+    assert.ok(enHomeHtml.includes('Miles to Dollars Calculator →'), 'EN home must contain Miles to Dollars task card');
     assert.ok(!enHomeHtml.includes('Convert points to dollars →'), 'EN home must not have old task card title');
-    assert.ok(enHomeHtml.includes('Estimate the travel value of an airline-mile balance'), 'EN home must have updated description');
+    assert.ok(enHomeHtml.includes('What are your points or miles worth?'), 'EN home task card must carry points-value intent copy');
 
     // EN homepage quick calculator verdict
     assert.ok(!enHomeHtml.includes('Transfer to Miles'), 'EN home must not have Transfer to Miles verdict');
