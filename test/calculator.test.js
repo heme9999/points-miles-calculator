@@ -1142,7 +1142,7 @@ test('Phase 9.11.2: United CNY Initialization, Collapsible Help, Button Accessib
 
   await t.test('F. Homepage Task Card & Verdict Phrasing', () => {
     // EN homepage task card
-    assert.ok(enHomeHtml.includes('Miles to Dollars Calculator →'), 'EN home must contain Miles to Dollars task card');
+    assert.ok(enHomeHtml.includes('Points Value Calculator →'), 'EN home task card must match the landing H1');
     assert.ok(!enHomeHtml.includes('Convert points to dollars →'), 'EN home must not have old task card title');
     assert.ok(enHomeHtml.includes('What are your points or miles worth?'), 'EN home task card must carry points-value intent copy');
 
@@ -1168,7 +1168,7 @@ test('Miles to Dollars Calculator Targeted Regression: Chase-Hyatt 2-step formul
     // EN verification
     assert.ok(enP2DHtml.includes('Do not conflate the valuation of a bank point with the valuation of a partner point'), 'Must clearly separate bank point and partner point');
     assert.ok(enP2DHtml.includes('Step 1 — Point Transfer:'), 'Must have Step 1 Point Transfer');
-    assert.ok(enP2DHtml.includes('50,000 Chase points × 1.0 (illustrative demo ratio) = 50,000 World of Hyatt points'), 'Step 1 calculation');
+    assert.ok(enP2DHtml.includes('50,000 Chase points × 1.0 (illustrative example ratio) = 50,000 World of Hyatt points'), 'Step 1 calculation');
     assert.ok(enP2DHtml.includes('Step 2 — Valuation at Partner Rate:'), 'Must have Step 2 Valuation');
     assert.ok(enP2DHtml.includes('50,000 Hyatt points × (1.5¢ per Hyatt point ÷ 100) = $750'), 'Step 2 calculation');
     assert.ok(enP2DHtml.includes('37,500 × $0.015 = $562.50'), 'Alternative ratio check (4:3)');
@@ -1176,7 +1176,7 @@ test('Miles to Dollars Calculator Targeted Regression: Chase-Hyatt 2-step formul
     // ZH verification
     assert.ok(zhP2DHtml.includes('切勿将银行积分价值与合作伙伴积分价值混为一谈'), 'ZH must separate bank and partner point valuations');
     assert.ok(zhP2DHtml.includes('步骤一：积分转入兑换'), 'ZH Step 1');
-    assert.ok(zhP2DHtml.includes('50,000 Chase 积分 × 1.0（演示比例）= 50,000 凯悦 Hyatt 积分'), 'ZH Step 1 formula');
+    assert.ok(zhP2DHtml.includes('50,000 Chase 积分 × 1.0（示例比例）= 50,000 凯悦 Hyatt 积分'), 'ZH Step 1 formula');
     assert.ok(zhP2DHtml.includes('步骤二：按伙伴积分价值计算旅行价值'), 'ZH Step 2');
     assert.ok(zhP2DHtml.includes('50,000 凯悦积分 × (1.5¢ ÷ 100) = $750'), 'ZH Step 2 formula');
     assert.ok(zhP2DHtml.includes('37,500 × $0.015 = $562.50'), 'ZH alternative ratio check');
@@ -1235,7 +1235,7 @@ test('Miles to Dollars Calculator Targeted Regression: Chase-Hyatt 2-step formul
     assert.ok(enP2DHtml.includes('Custom value per mile (always editable)'), 'EN custom option text');
     assert.ok(zhP2DHtml.includes('自定义每里估值（随时可直接输入修改）'), 'ZH custom option text');
     assert.ok(enP2DHtml.includes('Default 150,000 miles is an editable example'), 'EN default input labeled as editable example');
-    assert.ok(zhP2DHtml.includes('默认 150,000 为可修改的演示数值'), 'ZH default input labeled as editable example');
+    assert.ok(zhP2DHtml.includes('默认 150,000 为可修改的示例数值'), 'ZH default input labeled as editable example');
   });
 
   await t.test('5. Dynamic browser-like execution of preset buttons and edge inputs', () => {

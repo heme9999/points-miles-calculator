@@ -14,7 +14,7 @@ breadcrumbs:
 <p class="sub" style="margin-top: 0; margin-bottom: 10px;">将航空里程与信用卡积分折算为预估旅行价值。输入航空里程余额与每里参考估值，测算奖励机票兑换购买力。</p>
 
 <div class="direct-answer" id="directAnswerBox" style="margin-top: 0; margin-bottom: 12px; padding: 8px 12px; font-size: 0.85rem; line-height: 1.45;">
-  <strong>直接折现规则：</strong> 输入任意航空里程即可即时测算旅行价值。以中性 1.5 美分/里（约 <span id="spanCnyCppEcho">0.105</span> 元/里）测算，50,000 里程约合 <span id="spanEgCny">¥5,250</span>（或 $750）。该数值为教育演示建模，非现金提现保证。
+  <strong>直接折现规则：</strong> 输入任意航空里程即可即时测算旅行价值。以中性 1.5 美分/里（约 <span id="spanCnyCppEcho">0.105</span> 元/里）测算，50,000 里程约合 <span id="spanEgCny">¥5,250</span>（或 $750）。该数值为教育用途的示例测算，非现金提现保证。
 </div>
 
 <div class="panel" style="margin-top: 0;">
@@ -50,7 +50,7 @@ breadcrumbs:
   </div>
 
   <div class="field" style="margin-bottom: 14px;">
-    <label for="totalPoints">2. 航空里程数量（演示输入）<span class="hint" id="hintTotal">里程</span></label>
+    <label for="totalPoints">2. 航空里程数量（示例输入）<span class="hint" id="hintTotal">里程</span></label>
     <input type="number" id="totalPoints" value="150000" min="0" step="1" inputmode="numeric" aria-describedby="hintTotal unitTotal">
     <div class="preset-buttons" style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 6px;">
       <span style="font-size: 0.8rem; color: #64748b; font-weight: 500;">快速填入：</span>
@@ -62,7 +62,7 @@ breadcrumbs:
       <button type="button" class="btn-balance-preset" data-points="50000" aria-pressed="false">50,000</button>
       <button type="button" class="btn-balance-preset" data-points="100000" aria-pressed="false">100,000</button>
     </div>
-    <div class="unit" id="unitTotal" style="margin-top: 4px; font-size: 0.78rem;">默认 150,000 为可修改的演示数值，非自动读取真实账户余额。</div>
+    <div class="unit" id="unitTotal" style="margin-top: 4px; font-size: 0.78rem;">默认 150,000 为可修改的示例数值，非自动读取真实账户余额。</div>
   </div>
 
   <div class="field" style="margin-bottom: 12px;">
@@ -81,7 +81,7 @@ breadcrumbs:
         <label for="fxRate" style="font-size: 0.82rem; color: #475569; margin: 0;">美元兑人民币汇率假设：</label>
         <input type="number" id="fxRate" value="7.0" min="0.1" max="20" step="0.01" inputmode="decimal" style="width: 80px; padding: 2px 6px; font-size: 16px;" aria-describedby="unitFx">
       </div>
-      <div class="unit" id="unitFx" style="margin-top: 2px; font-size: 0.75rem; color: #64748b;">演示汇率，非实时牌价。1 USD = <span id="spanFxEcho">7.0</span> CNY</div>
+      <div class="unit" id="unitFx" style="margin-top: 2px; font-size: 0.75rem; color: #64748b;">参考汇率，非实时牌价。1 USD = <span id="spanFxEcho">7.0</span> CNY</div>
     </div>
   </div>
   
@@ -115,14 +115,14 @@ breadcrumbs:
       <option value="custom">自定义每里估值（随时可直接输入修改）</option>
       <option value="0.6">低面值里程情景：0.6美分/里 (约0.042元/里)</option>
       <option value="1.2">保守估值情景：1.2美分/里 (约0.084元/里)</option>
-      <option value="1.5" selected>中性航空里程演示情景：1.5美分/里 (约0.105元/里)</option>
+      <option value="1.5" selected>中性航空里程示例情景：1.5美分/里 (约0.105元/里)</option>
       <option value="2.0">较高价值兑换情景：2.0美分/里 (约0.140元/里)</option>
     </select>
     <div style="margin-top: 10px;">
       <label for="cppValue" id="labelCustomCpp" style="font-size: 0.85rem; color: #475569; font-weight: 500; display: block; margin-bottom: 4px;">自定义每里估值：</label>
       <input type="number" id="cppValue" value="0.105" min="0.0001" step="any" inputmode="decimal" aria-describedby="hintValuation unitValuation">
     </div>
-    <div class="unit" id="unitValuation">这些CPP仅用于比较不同估值情景，不是官方兑换比例、实时估值或保证价值。默认 1.5 美分（约 0.105 元）为可修改的演示估值，不是官方兑换比例、实时牌价或提现保证。最准确的估值应依据你打算兑换的真实机票行程。</div>
+    <div class="unit" id="unitValuation">这些CPP仅用于比较不同估值情景，不是官方兑换比例、实时估值或保证价值。默认 1.5 美分（约 0.105 元）为可修改的示例估值，不是官方兑换比例、实时牌价或提现保证。最准确的估值应依据你打算兑换的真实机票行程。</div>
   </div>
 </div>
 
@@ -174,7 +174,7 @@ breadcrumbs:
     <p>账户中累计有 60,000 航空里程，计划在订奖励机票前评估其大致价值规模。</p>
     <ul>
       <li><strong>里程数量：</strong> 60,000 里程</li>
-      <li><strong>假设每里价值：</strong> 1.5 美分/里（演示估值，USD $0.015/里；按 7.0 汇率折合约 ¥0.105/里）</li>
+      <li><strong>假设每里价值：</strong> 1.5 美分/里（示例估值，USD $0.015/里；按 7.0 汇率折合约 ¥0.105/里）</li>
       <li><strong>计算过程：</strong> <code>60,000 里程 × (1.5¢ ÷ 100) = $900</code>（折合 <code>$900 × 7.0 = ¥6,300</code>）</li>
       <li><strong>预估旅行价值：</strong> <strong>$900（约 ¥6,300）</strong></li>
     </ul>
@@ -187,8 +187,8 @@ breadcrumbs:
     <p><em>情景设定：持有 50,000 Chase Ultimate Rewards 积分，计划转入凯悦天地（World of Hyatt），并假设凯悦积分在目标酒店兑换中实现每点 1.5 美分（约 0.105 元/点）的旅行价值。</em></p>
     <ul>
       <li><strong>步骤一：积分转入兑换</strong><br>
-        <code>50,000 Chase 积分 × 1.0（演示比例）= 50,000 凯悦 Hyatt 积分</code><br>
-        <em>注意：1:1 比例为符合资格的高端信用卡常见演示输入。不同卡种、账户状态或限时加赠活动比例各异，转点前必须在发卡行网银后台核实不可撤销的实时比例。</em>
+        <code>50,000 Chase 积分 × 1.0（示例比例）= 50,000 凯悦 Hyatt 积分</code><br>
+        <em>注意：1:1 比例为符合资格的高端信用卡常见示例输入。不同卡种、账户状态或限时加赠活动比例各异，转点前必须在发卡行网银后台核实不可撤销的实时比例。</em>
       </li>
       <li><strong>步骤二：按伙伴积分价值计算旅行价值</strong><br>
         <code>50,000 凯悦积分 × (1.5¢ ÷ 100) = $750</code>（按 7.0 汇率折合约 <code>¥5,250</code>）
@@ -225,9 +225,9 @@ breadcrumbs:
           <td>不代表官方保底回收价格</td>
         </tr>
         <tr>
-          <td style="font-weight: 600; color: #0f172a;">中性航空里程演示情景</td>
+          <td style="font-weight: 600; color: #0f172a;">中性航空里程示例情景</td>
           <td>1.5¢ / 里</td>
-          <td>普通航空里程兑换的演示情景</td>
+          <td>普通航空里程兑换的示例情景</td>
           <td>不代表所有航司统一固定比例</td>
         </tr>
         <tr>
@@ -241,7 +241,7 @@ breadcrumbs:
   </div>
 
   <h2>常见航空里程折现参考表</h2>
-  <p>下表整理了常见里程数量在不同情景下的参考对照金额（美元以 <code>数量 × [美分 ÷ 100]</code> 计算，人民币金额按 7.0 演示汇率换算）：</p>
+  <p>下表整理了常见里程数量在不同情景下的参考对照金额（美元以 <code>数量 × [美分 ÷ 100]</code> 计算，人民币金额按 7.0 参考汇率换算）：</p>
   
   <div class="responsive-table-wrapper">
     <table class="responsive-table">
@@ -322,7 +322,7 @@ breadcrumbs:
     </table>
   </div>
   
-  <p style="font-size: 0.9em; color: #475569; line-height: 1.5;"><em>注：上述表格为估值情景演示，不代表航司官方保底回收价格。实际兑换价值取决于具体航班的票价水平、税费支出、转点比例及常客计划兑换表。详细估值方法可参阅我们的 <a href="/guides/airline-miles-value/">航空里程价值指南</a> 与 <a href="/methodology/">估值方法论</a>。</em></p>
+  <p style="font-size: 0.9em; color: #475569; line-height: 1.5;"><em>注：上述表格为估值情景示例，不代表航司官方保底回收价格。实际兑换价值取决于具体航班的票价水平、税费支出、转点比例及常客计划兑换表。详细估值方法可参阅我们的 <a href="/guides/airline-miles-value/">航空里程价值指南</a> 与 <a href="/methodology/">估值方法论</a>。</em></p>
 
   <div class="related-tools">
     <h3>更多常旅客决策计算器</h3>
@@ -542,7 +542,7 @@ breadcrumbs:
       select.options[0].text = '自定义每里估值';
       select.options[1].text = '低面值里程情景：0.6美分/里';
       select.options[2].text = '保守估值情景：1.2美分/里';
-      select.options[3].text = '中性航空里程演示情景：1.5美分/里';
+      select.options[3].text = '中性航空里程示例情景：1.5美分/里';
       select.options[4].text = '较高价值兑换情景：2.0美分/里';
       
       select.options[1].value = '0.6';
@@ -708,11 +708,11 @@ breadcrumbs:
     if (currentCurrency === 'USD') {
       total = P * (V / 100);
       $('dollarValue').textContent = '$' + Math.round(total).toLocaleString('en-US');
-      $('explain').textContent = `航空里程余额：${P.toLocaleString('zh-CN', {maximumFractionDigits:0})} 里 | 估值：${V}美分/里（演示假设）| 预估折合旅行价值：$${Math.round(total).toLocaleString('en-US')}。该数值为测算购买力演示，非官方保底提现金额。`;
+      $('explain').textContent = `航空里程余额：${P.toLocaleString('zh-CN', {maximumFractionDigits:0})} 里 | 估值：${V}美分/里（示例假设）| 预估折合旅行价值：$${Math.round(total).toLocaleString('en-US')}。该数值为测算购买力示例，非官方保底提现金额。`;
     } else {
       total = P * V;
       $('dollarValue').textContent = '¥' + Math.round(total).toLocaleString('zh-CN');
-      $('explain').textContent = `航空里程余额：${P.toLocaleString('zh-CN', {maximumFractionDigits:0})} 里 | 估值：${V}元/里（演示假设）| 预估折合旅行价值：¥${Math.round(total).toLocaleString('zh-CN')}。该数值为测算购买力演示，非官方保底提现金额。`;
+      $('explain').textContent = `航空里程余额：${P.toLocaleString('zh-CN', {maximumFractionDigits:0})} 里 | 估值：${V}元/里（示例假设）| 预估折合旅行价值：¥${Math.round(total).toLocaleString('zh-CN')}。该数值为测算购买力示例，非官方保底提现金额。`;
     }
     $('dollarValue').classList.add('win');
   }
