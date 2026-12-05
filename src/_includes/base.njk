@@ -14,8 +14,9 @@
 {% set siteName = 'Points & Miles Calculator' if isEnglish else site.name %}
 {% set homeNav = 'Home' if isEnglish else '首页' %}
 {% set homeUrl = '/en/' if isEnglish else '/' %}
-{% set zhUrl = site.url ~ (page.url | replace('/en/', '/')) %}
-{% set enUrl = site.url ~ ('/en' ~ page.url if not isEnglish else page.url) %}
+{#- zhPath / enPath override the counterpart URL when the two languages use different slugs; zhOnly = no English version -#}
+{% set zhUrl = site.url ~ (zhPath or (page.url | replace('/en/', '/'))) %}
+{% set enUrl = site.url ~ (enPath or ('/en' ~ page.url if not isEnglish else page.url)) %}
 
 <title>{{ seoTitle or (title ~ ' | ' ~ siteName) }}</title>
 <meta name="description" content="{{ description or site.description }}">
@@ -28,8 +29,10 @@
 {% if not englishOnly %}
 <link rel="alternate" hreflang="zh-CN" href="{{ zhUrl }}">
 {% endif %}
+{% if not zhOnly %}
 <link rel="alternate" hreflang="en" href="{{ enUrl }}">
 <link rel="alternate" hreflang="x-default" href="{{ enUrl }}">
+{% endif %}
 <meta property="og:title" content="{{ seoTitle or (title ~ ' | ' ~ siteName) }}">
 <meta property="og:description" content="{{ description or site.description }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
@@ -184,7 +187,7 @@
       <a href="{{ enUrl }}" hreflang="en" lang="en" aria-current="page" class="lang-link">English</a>
       {% else %}
       <a href="{{ zhUrl }}" hreflang="zh-CN" lang="zh-CN" aria-current="page" class="lang-link">中文</a>
-      <a href="{{ enUrl }}" hreflang="en" lang="en" class="lang-link">English</a>
+      <a href="{{ (site.url ~ '/en/') if zhOnly else enUrl }}" hreflang="en" lang="en" class="lang-link">English</a>
       {% endif %}
     </div>
   </header>

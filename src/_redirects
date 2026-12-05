@@ -1,0 +1,13 @@
+# Cloudflare Pages redirects (copied to the output root by .eleventy.js).
+# Format: <from> <to> <status>
+
+# M6 (2026-12-05): English blog posts moved from pinyin slugs to English slugs.
+/en/blog/yazhouwanlitong-licheng-jiazhi/ /en/blog/asia-miles-value/ 301
+/en/blog/yazhouwanlitong-licheng-jiazhi /en/blog/asia-miles-value/ 301
+/en/blog/xinyongka-jifen-zhuan-yazhouwanlitong/ /en/blog/credit-cards-that-transfer-to-asia-miles/ 301
+/en/blog/xinyongka-jifen-zhuan-yazhouwanlitong /en/blog/credit-cards-that-transfer-to-asia-miles/ 301
+
+# M6: CMB (China Merchants Bank) post withdrawn from the English site;
+# it only applies to Chinese domestic cards, so send it to the Chinese original.
+/en/blog/zhaohang-jifen-huan-licheng/ /blog/zhaohang-jifen-huan-licheng/ 301
+/en/blog/zhaohang-jifen-huan-licheng /blog/zhaohang-jifen-huan-licheng/ 301

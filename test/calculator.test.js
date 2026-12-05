@@ -1338,9 +1338,8 @@ test('Blog, Contact, About, and Fact-Check Regression Suite', async (t) => {
       '../_site/blog/yazhouwanlitong-licheng-jiazhi/index.html',
       '../_site/blog/xinyongka-jifen-zhuan-yazhouwanlitong/index.html',
       '../_site/blog/zhaohang-jifen-huan-licheng/index.html',
-      '../_site/en/blog/yazhouwanlitong-licheng-jiazhi/index.html',
-      '../_site/en/blog/xinyongka-jifen-zhuan-yazhouwanlitong/index.html',
-      '../_site/en/blog/zhaohang-jifen-huan-licheng/index.html'
+      '../_site/en/blog/asia-miles-value/index.html',
+      '../_site/en/blog/credit-cards-that-transfer-to-asia-miles/index.html'
     ];
 
     for (const relPath of blogFiles) {
@@ -1397,11 +1396,61 @@ test('Blog, Contact, About, and Fact-Check Regression Suite', async (t) => {
     assert.ok(brandH2, '品牌说明 <h2> must be inside .article-content container');
   });
 
-  await t.test('5. Chinese homepage fact-checked date is synchronized with English homepage (2026年9月 / September 2026)', () => {
+  await t.test('5. Homepages render one fact-check date from _data/factCheck.js (zh + en in sync)', () => {
+    const { lastFactChecked } = require('../src/_data/factCheck.js');
+    const [y, m] = lastFactChecked.split('-').map(Number);
+    const enMonth = ['January','February','March','April','May','June','July','August','September','October','November','December'][m - 1];
     const zhHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/index.html'), 'utf8');
     const enHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/en/index.html'), 'utf8');
-    assert.ok(zhHomeHtml.includes('最后事实审核：2026年9月'), 'Chinese home must be fact-checked 2026年9月');
-    assert.ok(enHomeHtml.includes('September 2026'), 'English home must be fact-checked September 2026');
+    assert.ok(zhHomeHtml.includes(`最后事实审核：${y}年${m}月`), 'Chinese home footer must use factCheck date');
+    assert.ok(zhHomeHtml.includes(`基准估值表（${y}年${m}月审核）`), 'Chinese home valuation table must use factCheck date');
+    assert.ok(enHomeHtml.includes(`Last Fact-Checked: ${enMonth} ${y}`), 'English home footer must use factCheck date');
+    assert.ok(enHomeHtml.includes(`(Audited: ${enMonth} ${y})`), 'English home valuation table must use factCheck date');
+    for (const html of [zhHomeHtml, enHomeHtml]) {
+      const other = [...html.matchAll(/(最后事实审核：|审核）|Last Fact-Checked: |Audited: )/g)].length;
+      assert.strictEqual(other, 2, 'Homepage must show exactly two fact-check mentions (table + footer)');
+      assert.ok(html.includes(`"lastReviewed": "${lastFactChecked}"`), 'JSON-LD lastReviewed must equal factCheck date');
+    }
+  });
+
+  await t.test('6. M6: pinyin EN blog slugs are 301-redirected, removed from build, and hreflang pairs point at real pages', () => {
+    const redirects = fs.readFileSync(path.resolve(__dirname, '../_site/_redirects'), 'utf8');
+    const expected = {
+      '/en/blog/yazhouwanlitong-licheng-jiazhi/': '/en/blog/asia-miles-value/',
+      '/en/blog/xinyongka-jifen-zhuan-yazhouwanlitong/': '/en/blog/credit-cards-that-transfer-to-asia-miles/',
+      '/en/blog/zhaohang-jifen-huan-licheng/': '/blog/zhaohang-jifen-huan-licheng/'
+    };
+    const sitemapXml = fs.readFileSync(path.resolve(__dirname, '../_site/sitemap.xml'), 'utf8');
+    for (const [from, to] of Object.entries(expected)) {
+      assert.ok(redirects.includes(`${from} ${to} 301`), `_redirects must 301 ${from} -> ${to}`);
+      assert.ok(!fs.existsSync(path.resolve(__dirname, `../_site${from}index.html`)), `${from} must no longer be built`);
+      assert.ok(fs.existsSync(path.resolve(__dirname, `../_site${to}index.html`)), `${to} must exist`);
+      assert.ok(!sitemapXml.includes(`<loc>https://points-miles-calculator.pages.dev${from}</loc>`), `Sitemap must not list ${from}`);
+    }
+
+    const base = 'https://points-miles-calculator.pages.dev';
+    const pairs = [
+      ['/blog/yazhouwanlitong-licheng-jiazhi/', '/en/blog/asia-miles-value/'],
+      ['/blog/xinyongka-jifen-zhuan-yazhouwanlitong/', '/en/blog/credit-cards-that-transfer-to-asia-miles/']
+    ];
+    for (const [zh, en] of pairs) {
+      for (const p of [zh, en]) {
+        const html = fs.readFileSync(path.resolve(__dirname, `../_site${p}index.html`), 'utf8');
+        assert.ok(html.includes(`hreflang="zh-CN" href="${base}${zh}"`), `${p} hreflang zh-CN must be ${zh}`);
+        assert.ok(html.includes(`hreflang="en" href="${base}${en}"`), `${p} hreflang en must be ${en}`);
+      }
+    }
+    const cmb = fs.readFileSync(path.resolve(__dirname, '../_site/blog/zhaohang-jifen-huan-licheng/index.html'), 'utf8');
+    assert.ok(!cmb.includes('hreflang="en" href='), 'zh-only CMB post must not declare an English alternate');
+  });
+
+  await t.test('7. M5: every sitemap URL has a git-derived lastmod within repo history', () => {
+    const sitemapXml = fs.readFileSync(path.resolve(__dirname, '../_site/sitemap.xml'), 'utf8');
+    const locs = sitemapXml.match(/<loc>/g) || [];
+    const lastmods = [...sitemapXml.matchAll(/<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/g)].map(m => m[1]);
+    assert.strictEqual(lastmods.length, locs.length, 'Every <url> must carry a <lastmod>');
+    const today = new Date().toISOString().slice(0, 10);
+    for (const d of lastmods) assert.ok(d >= '2026-08-08' && d <= today, `lastmod ${d} must lie within repo history`);
   });
 });
 
@@ -1425,9 +1474,8 @@ test('Phase 9.12: Blog Conversion CTA, Beginner Points-to-Miles Converter, Prese
     }
 
     const enBlogs = [
-      '../_site/en/blog/yazhouwanlitong-licheng-jiazhi/index.html',
-      '../_site/en/blog/xinyongka-jifen-zhuan-yazhouwanlitong/index.html',
-      '../_site/en/blog/zhaohang-jifen-huan-licheng/index.html'
+      '../_site/en/blog/asia-miles-value/index.html',
+      '../_site/en/blog/credit-cards-that-transfer-to-asia-miles/index.html'
     ];
     for (const rel of enBlogs) {
       const html = fs.readFileSync(path.resolve(__dirname, rel), 'utf8');
@@ -2779,7 +2827,7 @@ test('Phase 2026-11-25 Gatekeeper: Rewritten EN Calculator Titles/Descriptions, 
 
     const sitemap = fs.readFileSync(path.resolve(__dirname, '../_site/sitemap.xml'), 'utf8');
     const urls = Array.from(sitemap.matchAll(/<loc>(.*?)<\/loc>/g)).map(m => m[1]);
-    assert.strictEqual(urls.length, 119, 'Sitemap must have 119 URLs including chase-to-hyatt EN');
+    assert.strictEqual(urls.length, 118, 'Sitemap must have 118 URLs including chase-to-hyatt EN (119 minus EN CMB post withdrawn in M6)');
     assert.ok(urls.includes('https://points-miles-calculator.pages.dev/en/transfer/chase-to-hyatt/'));
   });
 

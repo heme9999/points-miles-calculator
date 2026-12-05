@@ -72,7 +72,8 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy({
     "src/favicon.svg": "favicon.svg",
     "src/favicon.ico": "favicon.ico",
-    "src/apple-touch-icon.png": "apple-touch-icon.png"
+    "src/apple-touch-icon.png": "apple-touch-icon.png",
+    "src/_redirects": "_redirects"
   });
 
   return {
