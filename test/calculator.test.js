@@ -655,7 +655,7 @@ test('Phase 9.11: High-potential page CTR, United Miles Value Calculator, and Am
 
     assert.strictEqual(title, 'Points & Miles to Dollars – Points Value Calculator');
     assert.ok(title.length <= 60, `Title too long: ${title.length}`);
-    assert.strictEqual(h1, 'Points & Miles to Dollars Calculator');
+    assert.strictEqual(h1, 'Points Value Calculator');
     assert.strictEqual(desc, 'Free points value calculator: how much are your points or miles worth? Enter a balance (e.g. 50,000 miles) to see low, typical and high dollar values.');
     assert.ok(doc.querySelector('h2').textContent.includes('Points Value Calculator') || Array.from(doc.querySelectorAll('h2')).some(h => h.textContent === 'How the Points Value Calculator Works'), 'Missing points value H2');
     assert.ok(desc.length >= 140 && desc.length <= 165, `Meta description length ${desc.length} out of bounds`);
