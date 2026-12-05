@@ -160,7 +160,7 @@ breadcrumbs:
 <p><em>Important: None of these benchmarks represent an official Amex fixed valuation. They are modeling scenarios designed to help cardholders evaluate their options.</em></p>
 
 <h2>The True Value of Amex Points</h2>
-<p>There is no official fixed cash value for Amex points. The generally accepted baseline value for Amex Membership Rewards is around <strong>2.0¢ per point</strong>, based on third-party estimates from major travel media outlets (like TPG or OMAAT). However, <em>your</em> actual value depends on exactly how you redeem them.</p>
+<p>There is no official fixed cash value for Amex points. Our baseline value for Amex Membership Rewards is <strong>1.5¢ per point</strong> — deliberately conservative; third-party estimates from OMAAT and TPG currently range from 1.7¢ to 2.0¢ and assume strong transfer-partner redemptions. However, <em>your</em> actual value depends on exactly how you redeem them.</p>
 
 <p>It is crucial to understand the difference between <strong>valuation scenarios</strong> (a theoretical average) and <strong>actual CPP (Cents Per Point)</strong> (the exact value of a specific ticket). When you actually redeem your points, the value you get will fall into one of three distinct categories:</p>
 <ul>
@@ -193,10 +193,10 @@ breadcrumbs:
 
 <h2>Data Sources and Last Fact-Checked</h2>
 <ul>
-  <li><strong>[Editorial] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/guide/monthly-valuations/" target="_blank" rel="noopener">Baseline Value (2.0¢)</a></li>
+  <li><strong>[Editorial] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/loyalty-programs/monthly-valuations/" target="_blank" rel="noopener">Baseline Value (2.0¢)</a></li>
   <li><strong>[Official] Amex Official Rules</strong>: <a href="https://www.americanexpress.com/en-us/rewards/membership-rewards/" target="_blank" rel="noopener">Transfer Ratios</a></li>
 </ul>
-<p class="disclaimer"><em>Last Fact-Checked: October 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice. Third-party valuations are not real-time or guaranteed.</em></p>
+<p class="disclaimer"><em>Last Fact-Checked: December 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice. Third-party valuations are not real-time or guaranteed.</em></p>
 
 <script>
 (function() {

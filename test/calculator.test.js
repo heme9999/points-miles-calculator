@@ -2184,10 +2184,10 @@ test('Phase 9.14: Miles to Dollars Program Selection, Zero-Drift Currency Toggle
     assert.ok(programMetaBox.textContent.includes('MileagePlus'));
     assert.ok(programMetaBox.textContent.includes('United'));
 
-    // Switch to Aeroplan -> 1.5¢
+    // Switch to Aeroplan -> 1.4¢
     select.value = 'aeroplan';
     select.dispatchEvent(new dom.window.Event('change'));
-    assert.strictEqual(cppInput.value, '1.5');
+    assert.strictEqual(cppInput.value, '1.4');
     assert.ok(programMetaBox.textContent.includes('Aeroplan'));
 
     // Switch to Asia Miles -> 1.3¢
@@ -2310,7 +2310,7 @@ test('Phase 9.14: Miles to Dollars Program Selection, Zero-Drift Currency Toggle
     assert.strictEqual(doc.getElementById('outTransferable').textContent, '60,000');
     assert.strictEqual(doc.getElementById('outMiles').textContent, '69,000');
     assert.strictEqual(doc.getElementById('outMultiplier').textContent, '1.15');
-    assert.strictEqual(doc.getElementById('outValue').textContent, '$1,035');
+    assert.strictEqual(doc.getElementById('outValue').textContent, '$966');
   });
 
   await t.test('7. Transfer Pairs: Capital One to EVA Air calculation (50,000 pts -> 37,500 miles)', () => {
@@ -2805,18 +2805,18 @@ test('Phase 2026-11-25 Gatekeeper: Rewritten EN Calculator Titles/Descriptions, 
     assert.ok(doc.querySelector('link[hreflang="x-default"]'), 'Missing x-default hreflang');
     assert.ok(html.includes('November 25, 2026'), 'Must include fact-check date');
 
-    // Default: Reserve 1:1 with 50,000 Chase pts -> 50,000 Hyatt pts ($850)
+    // Default: Reserve 1:1 with 50,000 Chase pts -> 50,000 Hyatt pts ($750 @ 1.5¢)
     assert.strictEqual(doc.getElementById('outTransferable').textContent, '50,000');
     assert.strictEqual(doc.getElementById('outHyattPoints').textContent, '50,000');
-    assert.strictEqual(doc.getElementById('outValue').textContent, '$850');
+    assert.strictEqual(doc.getElementById('outValue').textContent, '$750');
     assert.strictEqual(doc.getElementById('outBaseRatio').textContent, '1:1');
 
-    // Switch to Sapphire Preferred 4:3 with 50,000 pts -> 37,500 Hyatt pts ($638)
+    // Switch to Sapphire Preferred 4:3 with 50,000 pts -> 37,500 Hyatt pts ($563)
     const tier = doc.getElementById('chaseCardTier');
     tier.value = '0.75';
     tier.dispatchEvent(new dom.window.Event('change'));
     assert.strictEqual(doc.getElementById('outHyattPoints').textContent, '37,500');
-    assert.strictEqual(doc.getElementById('outValue').textContent, '$638');
+    assert.strictEqual(doc.getElementById('outValue').textContent, '$563');
     assert.strictEqual(doc.getElementById('outBaseRatio').textContent, '4:3');
 
     // 52,400 Chase pts on Preferred 4:3 -> 52,000 transferable, 400 remainder, 39,000 Hyatt pts

@@ -58,8 +58,8 @@ breadcrumbs:
   <div class="perf"></div>
   <div class="stub">
     <div>
-      <div class="verdict-label">Illustrative Value (@ 1.5¢)</div>
-      <div class="verdict" id="outValue">$750</div>
+      <div class="verdict-label">Illustrative Value (@ 1.4¢)</div>
+      <div class="verdict" id="outValue">$700</div>
     </div>
     <div class="code" id="outCode">RATIO 1:1</div>
   </div>
@@ -96,7 +96,7 @@ breadcrumbs:
     <li><strong>Base Points (1:1 base ratio)</strong>: 60,000 Aeroplan points.</li>
     <li><strong>Promotional Bonus (15% assumption)</strong>: 9,000 bonus Aeroplan points.</li>
     <li><strong>Total Received</strong>: <strong>69,000 Aeroplan points</strong> (effective multiplier: <strong>1.15</strong>).</li>
-    <li><strong>Estimated Travel Purchasing Power</strong>: At an illustrative 1.5¢ benchmark valuation assumption, 69,000 Aeroplan points yield approximately <strong>$1,035</strong> in travel purchasing power. (This valuation is an illustrative modeling assumption, not a guaranteed cash price).</li>
+    <li><strong>Estimated Travel Purchasing Power</strong>: At an illustrative 1.4¢ benchmark valuation assumption, 69,000 Aeroplan points yield approximately <strong>$966</strong> in travel purchasing power. (This valuation is an illustrative modeling assumption, not a guaranteed cash price).</li>
   </ul>
 
   <h2>Transfer Rules, Fees, and Friction Points</h2>
@@ -108,7 +108,7 @@ breadcrumbs:
   </ul>
 
   <h2>Valuation Trade-Off: Is Transferring Amex to Aeroplan Worth It?</h2>
-  <p>Both Amex Membership Rewards points and Air Canada Aeroplan points are commonly modeled with an editorial reference around <strong>1.5¢ per point</strong>. However, identical baseline assumptions do not by themselves prove that a given transfer is advantageous.</p>
+  <p>Amex Membership Rewards points are modeled at about <strong>1.5¢</strong> each and Air Canada Aeroplan points at about <strong>1.4¢</strong>. At a 1:1 ratio you are swapping 1.5¢ points for 1.4¢ miles, so a transfer only makes sense when the redemption's actual CPP beats 1.5¢.</p>
   <p>Transferring to Aeroplan creates genuine outsized value when:</p>
   <ol>
     <li><strong>Transatlantic &amp; Transpacific Business Class</strong>: Booking Star Alliance partner premium cabins where cash airfares exceed $3,500+ and fuel surcharges are waived, delivering CPP well above 2.0¢–3.5¢.</li>
@@ -151,7 +151,7 @@ breadcrumbs:
       const remainder = pts - transferable;
       const multiplier = 1.0 * (1 + bonus / 100);
       const miles = Math.round(transferable * multiplier);
-      const estValue = (miles * 0.015).toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+      const estValue = (miles * 0.014).toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
 
       $('outTransferable').textContent = transferable.toLocaleString('en-US');
       $('outMiles').textContent = miles.toLocaleString('en-US');

@@ -19,7 +19,7 @@ breadcrumbs:
 <div class="callout">
   <strong>核心声明：</strong> 常客计划的积分和里程不具备法定的固定价值。以下估值区间综合了英文媒体与常旅客圈的行业参考（美元原值按汇率 约 7.00 概算为人民币），仅供参考。
 </div>
-<p>在业界普遍参考中，Capital One Miles 的基准估值约为 <strong>0.11 - 0.13 元/点</strong>。</p>
+<p>本站 Capital One Miles 基准估值为 <strong>1.5 美分/点（约 0.105 元/点）</strong>，有意保守，低于 OMAAT 与 TPG 公布的 1.7–1.85 美分区间（后者假设能用好转点伙伴，见文末数据来源）。</p>
 <p>你在实际使用中，价值（CPP, Cents Per Point）会呈现明显的差异：</p>
 <ul>
   <li><strong>较差兑换（明显低于基准线）</strong>：通常发生在直接抵扣信用卡账单、在积分商城兑换实物商品（如 Apple 电子产品）、或者在淡季兑换现金价格本身就很便宜的航班/酒店。</li>
@@ -57,8 +57,8 @@ breadcrumbs:
 
 <h2>数据来源与最后事实核查</h2>
 <ul>
-  <li><strong>[行业参考] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/guide/monthly-valuations/" target="_blank" rel="noopener">基准估值 (1.85¢)</a> （核查日期：2026年10月）</li>
+  <li><strong>[行业参考] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/loyalty-programs/monthly-valuations/" target="_blank" rel="noopener">基准估值 (1.85¢)</a> （核查日期：2026年12月）</li>
   <li><strong>[官方来源] Capital One Official Terms</strong>: <a href="https://www.capitalone.com/credit-cards/travel-and-miles/" target="_blank" rel="noopener">官方转点伙伴列表</a> （核查日期：2026年10月）</li>
   <li><strong>数据汇率折算</strong>：按美元基准参考价估算，当前参考汇率 约 7.00</li>
 </ul>
-<p class="disclaimer"><em>最后事实核查时间：2026年10月。免责声明：本站提供的估值与计算结果仅供参考，不构成任何财务建议。</em></p>
+<p class="disclaimer"><em>最后事实核查时间：2026年12月。免责声明：本站提供的估值与计算结果仅供参考，不构成任何财务建议。</em></p>

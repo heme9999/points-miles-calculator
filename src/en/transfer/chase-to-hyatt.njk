@@ -68,8 +68,8 @@ breadcrumbs:
   <div class="perf"></div>
   <div class="stub">
     <div>
-      <div class="verdict-label">Est. Value (@ 1.7¢)</div>
-      <div class="verdict" id="outValue">$850</div>
+      <div class="verdict-label">Est. Value (@ 1.5¢)</div>
+      <div class="verdict" id="outValue">$750</div>
     </div>
     <div class="code" id="outCode">RATIO 1:1</div>
   </div>
@@ -169,7 +169,7 @@ breadcrumbs:
       const remainder = pts - transferable;
       const multiplier = ratio * (1 + bonus / 100);
       const hyattPts = Math.round(transferable * multiplier);
-      const estValue = (hyattPts * 0.017).toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+      const estValue = (hyattPts * 0.015).toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
 
       $('outTransferable').textContent = transferable.toLocaleString('en-US');
       $('outHyattPoints').textContent = hyattPts.toLocaleString('en-US');

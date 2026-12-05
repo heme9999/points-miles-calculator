@@ -19,7 +19,7 @@ breadcrumbs:
 <div class="callout">
   <strong>Editorial Disclaimer:</strong> Loyalty points and miles do not have a fixed, legal cash value. The valuations below are editorial estimates based on industry consensus and real-world redemption data.
 </div>
-<p>The generally accepted baseline value for Capital One Miles is around <strong>1.85¢ per point</strong>.</p>
+<p>Our baseline value for Capital One Miles is <strong>1.5¢ per mile</strong> — deliberately conservative, below the 1.7¢–1.85¢ range published by OMAAT and TPG, which assumes strong transfer-partner redemptions (see sources below).</p>
 <p>When you actually redeem your points, the value you get (Cents Per Point, or CPP) will fall into one of three categories:</p>
 <ul>
   <li><strong>Poor Redemptions (Below Baseline)</strong>: This usually happens when redeeming points for statement credits, merchandise (like Apple products), or off-peak economy flights that are already very cheap in cash.</li>
@@ -57,7 +57,7 @@ breadcrumbs:
 
 <h2>Data Sources and Last Fact-Checked</h2>
 <ul>
-  <li><strong>[Editorial] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/guide/monthly-valuations/" target="_blank" rel="noopener">Baseline Value (1.85¢)</a> (Last checked: October 2026)</li>
+  <li><strong>[Editorial] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/loyalty-programs/monthly-valuations/" target="_blank" rel="noopener">Baseline Value (1.85¢)</a> (Last checked: December 2026)</li>
   <li><strong>[Official] Capital One Official Terms</strong>: <a href="https://www.capitalone.com/credit-cards/travel-and-miles/" target="_blank" rel="noopener">Transfer Partners</a> (Last checked: October 2026)</li>
 </ul>
-<p class="disclaimer"><em>Last Fact-Checked: October 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice.</em></p>
+<p class="disclaimer"><em>Last Fact-Checked: December 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice.</em></p>

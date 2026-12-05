@@ -19,7 +19,7 @@ breadcrumbs:
 <div class="callout">
   <strong>Editorial Disclaimer:</strong> Loyalty points and miles do not have a fixed, legal cash value. The valuations below are editorial estimates based on industry consensus and real-world redemption data.
 </div>
-<p>The generally accepted baseline value for Citi ThankYou Points (TYP) is around <strong>1.8¢ per point</strong>.</p>
+<p>Our baseline value for Citi ThankYou Points (TYP) is <strong>1.4¢ per point</strong> — deliberately conservative, below the 1.7¢–1.95¢ range published by OMAAT and TPG, which assumes strong transfer-partner redemptions (see sources below).</p>
 <p>When you actually redeem your points, the value you get (Cents Per Point, or CPP) will fall into one of three categories:</p>
 <ul>
   <li><strong>Poor Redemptions (Below Baseline)</strong>: This usually happens when redeeming points for statement credits, merchandise (like Apple products), or off-peak economy flights that are already very cheap in cash.</li>
@@ -53,8 +53,8 @@ breadcrumbs:
 
 <h2>Data Sources and Last Fact-Checked</h2>
 <ul>
-  <li><strong>[Editorial] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/guide/monthly-valuations/" target="_blank" rel="noopener">Baseline Value (1.8¢)</a> (Last checked: October 2026)</li>
-  <li><strong>[Editorial] OMAAT Value Guide</strong>: <a href="https://onemileatatime.com/guides/value-frequent-flyer-miles/" target="_blank" rel="noopener">Baseline Value (1.7¢)</a> (Last checked: October 2026)</li>
+  <li><strong>[Editorial] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/loyalty-programs/monthly-valuations/" target="_blank" rel="noopener">Baseline Value (1.95¢)</a> (Last checked: December 2026)</li>
+  <li><strong>[Editorial] OMAAT Value Guide</strong>: <a href="https://onemileatatime.com/guides/value-miles-points/" target="_blank" rel="noopener">Baseline Value (1.7¢)</a> (Last checked: December 2026)</li>
   <li><strong>[Official] Citi ThankYou Official</strong>: <a href="https://www.thankyou.com/" target="_blank" rel="noopener">Transfer Partners</a> (Last checked: October 2026)</li>
 </ul>
-<p class="disclaimer"><em>Last Fact-Checked: October 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice.</em></p>
+<p class="disclaimer"><em>Last Fact-Checked: December 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice.</em></p>

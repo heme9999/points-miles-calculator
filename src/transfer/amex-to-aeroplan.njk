@@ -58,8 +58,8 @@ breadcrumbs:
   <div class="perf"></div>
   <div class="stub">
     <div>
-      <div class="verdict-label">参考估值 (1.5¢/点假设)</div>
-      <div class="verdict" id="outValue">¥5,250</div>
+      <div class="verdict-label">参考估值 (1.4¢/点假设)</div>
+      <div class="verdict" id="outValue">¥4,900</div>
     </div>
     <div class="code" id="outCode">比例 1:1</div>
   </div>
@@ -75,7 +75,7 @@ breadcrumbs:
 </div>
 
 <div class="callout" style="margin-top: 1.5rem;">
-  <strong>官方数据源与适用账户：</strong> 核验自 <a href="https://global.americanexpress.com/rewards/transfer" target="_blank" rel="noopener">Amex US 官方转点伙伴页</a>（最近核验：2026年11月）。适用于持有美版 Membership Rewards 信用卡账户（仅持有商业或借记卡 Rewards Checking 时转点可能受限）。加赠活动以本人运通后台当前显示为准。
+  <strong>官方数据源与适用账户：</strong> 核验自 <a href="https://global.americanexpress.com/rewards/transfer" target="_blank" rel="noopener">Amex US 官方转点伙伴页</a>（最近核验：2026年12月）。适用于持有美版 Membership Rewards 信用卡账户（仅持有商业或借记卡 Rewards Checking 时转点可能受限）。加赠活动以本人运通后台当前显示为准。
 </div>
 
 <div class="article-content prose" style="margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--line);">
@@ -97,7 +97,7 @@ breadcrumbs:
     <li><strong>基础到账</strong>：60,000 Aeroplan 点数（1:1 基础比例）。</li>
     <li><strong>加赠到账 (15% 假设)</strong>：额外获得 9,000 点数。</li>
     <li><strong>实际到账总额</strong>：<strong>69,000 点 Aeroplan</strong>（最终有效倍率：<strong>1.15</strong>）。</li>
-    <li><strong>参考出行价值</strong>：按加航 1.5 美分/点行业参考假设，69,000 里程折合 1,035 美元（按 7.0 演示汇率约合 <strong>¥7,245</strong>）。（注：该估值仅为本次演示假设，非现金回购保证）。</li>
+    <li><strong>参考出行价值</strong>：按加航 1.4 美分/点行业参考假设，69,000 里程折合 966 美元（按 7.0 汇率约合 <strong>¥6,762</strong>）。（注：该估值仅为示例假设，非现金回购保证）。</li>
   </ul>
 
   <h2>转点费用、到账时效与核心优势</h2>
@@ -109,7 +109,7 @@ breadcrumbs:
   </ul>
 
   <h2>估值权衡：把 Amex 积分转成加航划算吗？</h2>
-  <p>Amex MR 积分与加航 Aeroplan 的行业参考估值虽然通常都在 <strong>1.5 美分/点（约 ¥0.105/点）</strong> 附近，但相同的基准估值并不能单独证明某次转点必然划算。</p>
+  <p>Amex MR 积分的参考估值约 <strong>1.5 美分/点（约 ¥0.105）</strong>，加航 Aeroplan 约 <strong>1.4 美分/点（约 ¥0.098）</strong>。按 1:1 转点，相当于用 1.5 美分的积分换 1.4 美分的里程，只有当这次兑换的实际 CPP 高于 1.5 美分时，转点才划算。</p>
   <p><strong>判断是否划算的正确方法：</strong></p>
   <ol>
     <li>使用 <a href="/calculators/cents-per-point/">CPP 计算器</a> 计算目标行程的实际每点价值：<code>(现金票价 − 免票自付税费) ÷ 所需加航里程</code>；</li>
@@ -152,7 +152,7 @@ breadcrumbs:
       const remainder = pts - transferable;
       const multiplier = 1.0 * (1 + bonus / 100);
       const miles = Math.round(transferable * multiplier);
-      const estCny = Math.round(miles * 0.015 * 7.0);
+      const estCny = Math.round(miles * 0.014 * 7.0);
 
       $('outTransferable').textContent = transferable.toLocaleString('zh-CN');
       $('outMiles').textContent = miles.toLocaleString('zh-CN');

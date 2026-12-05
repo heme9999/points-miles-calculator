@@ -19,7 +19,7 @@ breadcrumbs:
 <div class="callout">
   <strong>Editorial Disclaimer:</strong> Loyalty points and miles do not have a fixed, legal cash value. The valuations below are editorial estimates based on industry consensus and real-world redemption data.
 </div>
-<p>The generally accepted baseline value for World of Hyatt is around <strong>1.7¢ per point</strong>.</p>
+<p>Our baseline value for World of Hyatt is <strong>1.5¢ per point</strong>, which is within the 1.4¢–1.65¢ range published by OMAAT and TPG (see sources below).</p>
 <p>When you actually redeem your points, the value you get (Cents Per Point, or CPP) will fall into one of three categories:</p>
 <ul>
   <li><strong>Poor Redemptions (Below Baseline)</strong>: This usually happens when redeeming points for statement credits, merchandise (like Apple products), or off-peak economy flights that are already very cheap in cash.</li>
@@ -54,8 +54,8 @@ breadcrumbs:
 
 <h2>Data Sources and Last Fact-Checked</h2>
 <ul>
-  <li><strong>[Editorial] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/guide/monthly-valuations/" target="_blank" rel="noopener">Baseline Value (1.7¢)</a> (Last checked: October 2026)</li>
-  <li><strong>[Editorial] OMAAT Value Guide</strong>: <a href="https://onemileatatime.com/guides/value-frequent-flyer-miles/" target="_blank" rel="noopener">Baseline Value (1.5¢)</a> (Last checked: October 2026)</li>
+  <li><strong>[Editorial] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/loyalty-programs/monthly-valuations/" target="_blank" rel="noopener">Baseline Value (1.65¢)</a> (Last checked: December 2026)</li>
+  <li><strong>[Editorial] OMAAT Value Guide</strong>: <a href="https://onemileatatime.com/guides/value-miles-points/" target="_blank" rel="noopener">Baseline Value (1.4¢)</a> (Last checked: December 2026)</li>
   <li><strong>[Official] World of Hyatt Official</strong>: <a href="https://world.hyatt.com/" target="_blank" rel="noopener">Peak/Off-Peak Charts</a> (Last checked: October 2026)</li>
 </ul>
-<p class="disclaimer"><em>Last Fact-Checked: October 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice.</em></p>
+<p class="disclaimer"><em>Last Fact-Checked: December 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice.</em></p>

@@ -19,7 +19,7 @@ breadcrumbs:
 <div class="callout">
   <strong>Editorial Disclaimer:</strong> Loyalty points and miles do not have a fixed, legal cash value. The valuations below are editorial estimates based on industry consensus and real-world redemption data.
 </div>
-<p>Our baseline value for Marriott Bonvoy is <strong>0.8¢ per point</strong>, within the 0.7¢–0.84¢ range published by OMAAT and TPG (see sources below).</p>
+<p>Our baseline value for Marriott Bonvoy is <strong>0.7¢ per point</strong>, which matches the 0.7¢ published by both TPG and OMAAT (see sources below).</p>
 <p>When you actually redeem your points, the value you get (Cents Per Point, or CPP) will fall into one of three categories:</p>
 <ul>
   <li><strong>Poor Redemptions (Below Baseline)</strong>: This usually happens when redeeming points for statement credits, merchandise (like Apple products), or off-peak economy flights that are already very cheap in cash.</li>
@@ -53,8 +53,8 @@ breadcrumbs:
 
 <h2>Data Sources and Last Fact-Checked</h2>
 <ul>
-  <li><strong>[Editorial] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/guide/monthly-valuations/" target="_blank" rel="noopener">Baseline Value (0.84¢)</a> (Last checked: October 2026)</li>
-  <li><strong>[Editorial] OMAAT Value Guide</strong>: <a href="https://onemileatatime.com/guides/value-frequent-flyer-miles/" target="_blank" rel="noopener">Baseline Value (0.7¢)</a> (Last checked: October 2026)</li>
+  <li><strong>[Editorial] TPG Monthly Valuations</strong>: <a href="https://thepointsguy.com/loyalty-programs/monthly-valuations/" target="_blank" rel="noopener">Baseline Value (0.7¢)</a> (Last checked: December 2026)</li>
+  <li><strong>[Editorial] OMAAT Value Guide</strong>: <a href="https://onemileatatime.com/guides/value-miles-points/" target="_blank" rel="noopener">Baseline Value (0.7¢)</a> (Last checked: December 2026)</li>
   <li><strong>[Official] Marriott Bonvoy Official</strong>: <a href="https://www.marriott.com/loyalty.mi" target="_blank" rel="noopener">Dynamic Pricing</a> (Last checked: October 2026)</li>
 </ul>
-<p class="disclaimer"><em>Last Fact-Checked: October 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice.</em></p>
+<p class="disclaimer"><em>Last Fact-Checked: December 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice.</em></p>

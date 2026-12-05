@@ -84,7 +84,7 @@ breadcrumbs:
   {% endfor %}
 </div>
 
-<p>在业界普遍参考中，Chase Ultimate Rewards (UR) 的基准估值约为 <strong>0.13 - 0.15 元/点</strong>。</p>
+<p>本站 Chase Ultimate Rewards (UR) 基准估值为 <strong>1.5 美分/点（约 0.105 元/点）</strong>，有意保守，低于 OMAAT 与 TPG 公布的 1.7–2.1 美分区间（后者假设能用好转点伙伴）。</p>
 <p>你在实际使用中，价值（CPP, Cents Per Point）会呈现明显的差异：</p>
 <ul>
   <li><strong>较差兑换（明显低于基准线）</strong>：通常发生在直接抵扣信用卡账单、在积分商城兑换实物商品（如 Apple 电子产品）、或者在淡季兑换现金价格本身就很便宜的航班/酒店。</li>
@@ -127,7 +127,7 @@ breadcrumbs:
   <li><strong>[官方来源] Chase 蓝宝石卡官方权益页面</strong>: <a href="https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred" target="_blank" rel="noopener">Chase Sapphire Preferred 权益说明</a></li>
   <li><strong>[官方来源] Chase Sapphire Reserve 官方权益页面</strong>: <a href="https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve" target="_blank" rel="noopener">Chase Sapphire Reserve 权益说明</a></li>
   <li><strong>[官方来源] Chase Ultimate Rewards 积分中心</strong>: <a href="https://ultimaterewardspoints.chase.com/" target="_blank" rel="noopener">官方计划规则与兑换条款</a></li>
-  <li><strong>[行业参考] TPG 估值基准</strong>: <a href="https://thepointsguy.com/guide/monthly-valuations/" target="_blank" rel="noopener">通常约 2.0¢/点</a></li>
+  <li><strong>[行业参考] TPG 估值基准</strong>: <a href="https://thepointsguy.com/loyalty-programs/monthly-valuations/" target="_blank" rel="noopener">2.1¢/点（2026年12月）</a></li>
   <li><strong>数据汇率折算</strong>：按美元基准参考价估算，当前参考汇率假设为 1 USD = 7.00 CNY</li>
 </ul>
-<p class="disclaimer"><em>最后事实核查时间：2026年11月。免责声明：本站提供的估值与计算结果仅供参考，不构成任何财务建议。第三方估值非实时且不保证。</em></p>
+<p class="disclaimer"><em>最后事实核查时间：2026年12月。免责声明：本站提供的估值与计算结果仅供参考，不构成任何财务建议。第三方估值非实时且不保证。</em></p>

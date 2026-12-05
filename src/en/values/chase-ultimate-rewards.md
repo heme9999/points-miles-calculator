@@ -93,7 +93,7 @@ breadcrumbs:
   <li><strong>Grandfathered/Transition Accounts</strong>: Some older accounts or specific redemption categories may temporarily retain legacy 1.5¢/1.25¢ redemption rates, but this is no longer universal for all cardholders.</li>
   <li><strong>Chase Freedom® Family</strong>: On their own, these cards offer a base <strong>1.0¢</strong> per point (cash back). You can combine points with a premium Sapphire or Ink card to access Points Boosts and transfer partners.</li>
 </ul>
-<p>While third-party editorial valuations often peg the theoretical value of Chase points around <strong>2.0¢ per point</strong>, your actual baseline depends on current Points Boost offers and transfer opportunities.</p>
+<p>Our baseline value for Chase Ultimate Rewards is <strong>1.5¢ per point</strong>. Third-party editorial valuations (OMAAT 1.7¢, TPG 2.1¢ as of December 2026) assume strong transfer redemptions; your actual baseline depends on current Points Boost offers and transfer opportunities.</p>
 
 <h2>The Chase Redemption Decision Flow</h2>
 <p>To maximize your Chase Ultimate Rewards, you have three distinct redemption paths. You should always compare them before booking:</p>
@@ -134,6 +134,6 @@ breadcrumbs:
   <li><strong>Official Chase Sapphire Preferred Benefits</strong>: <a href="https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred" target="_blank" rel="noopener">Chase Sapphire Preferred Card Details</a></li>
   <li><strong>Official Chase Sapphire Reserve Benefits</strong>: <a href="https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve" target="_blank" rel="noopener">Chase Sapphire Reserve Card Details</a></li>
   <li><strong>Official Chase Ultimate Rewards Portal</strong>: <a href="https://ultimaterewardspoints.chase.com/" target="_blank" rel="noopener">Direct from Chase</a></li>
-  <li><strong>Editorial Estimates (e.g. TPG)</strong>: <a href="https://thepointsguy.com/guide/monthly-valuations/" target="_blank" rel="noopener">Usually around 2.0¢ per point</a></li>
+  <li><strong>Editorial Estimates (e.g. TPG)</strong>: <a href="https://thepointsguy.com/loyalty-programs/monthly-valuations/" target="_blank" rel="noopener">2.1¢ per point (December 2026)</a></li>
 </ul>
-<p class="disclaimer"><em>Last Fact-Checked: November 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice. Third-party valuations are not real-time or guaranteed.</em></p>
+<p class="disclaimer"><em>Last Fact-Checked: December 2026. Editorial Disclaimer: Valuations are estimates for educational purposes and do not constitute financial advice. Third-party valuations are not real-time or guaranteed.</em></p>
