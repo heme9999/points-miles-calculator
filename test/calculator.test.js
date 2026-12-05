@@ -112,7 +112,7 @@ test('Bilingual Structure & Hreflang Validation', async (t) => {
   });
 
   await t.test('3. English pages have no Chinese template leakage', () => {
-    const enIndex = fs.readFileSync(path.join(siteDir, 'en/index.html'), 'utf8');
+    const enIndex = fs.readFileSync(path.join(siteDir, 'index.html'), 'utf8');
 
     assert.strictEqual(enIndex.includes('首页'), false, 'Should not contain Chinese breadcrumbs');
     assert.strictEqual(enIndex.includes('undefined'), false, 'Should not contain undefined');
@@ -121,15 +121,17 @@ test('Bilingual Structure & Hreflang Validation', async (t) => {
   });
 
   await t.test('4. Canonical URLs point to themselves', () => {
-    const zhIndex = fs.readFileSync(path.join(siteDir, 'index.html'), 'utf8');
-    const enIndex = fs.readFileSync(path.join(siteDir, 'en/index.html'), 'utf8');
-    assert.match(zhIndex, /<link rel="canonical" href="[^"]+?\/">/);
-    assert.match(enIndex, /<link rel="canonical" href="[^"]+?\/en\/">/);
+    // Root / is the English homepage; the Chinese homepage lives at /zh/
+    const zhIndex = fs.readFileSync(path.join(siteDir, 'zh/index.html'), 'utf8');
+    const enIndex = fs.readFileSync(path.join(siteDir, 'index.html'), 'utf8');
+    assert.match(zhIndex, /<link rel="canonical" href="https:\/\/points-miles-calculator\.pages\.dev\/zh\/">/);
+    assert.match(enIndex, /<link rel="canonical" href="https:\/\/points-miles-calculator\.pages\.dev\/">/);
   });
 
   await t.test('5. x-default points to English version', () => {
-    const zhIndex = fs.readFileSync(path.join(siteDir, 'index.html'), 'utf8');
-    assert.match(zhIndex, /<link rel="alternate" hreflang="x-default" href="[^"]+?\/en\/">/);
+    const zhIndex = fs.readFileSync(path.join(siteDir, 'zh/index.html'), 'utf8');
+    assert.match(zhIndex, /<link rel="alternate" hreflang="x-default" href="https:\/\/points-miles-calculator\.pages\.dev\/">/);
+    assert.match(zhIndex, /<link rel="alternate" hreflang="en" href="https:\/\/points-miles-calculator\.pages\.dev\/">/);
   });
 
   await t.test('2. Hreflang links are present', () => {
@@ -942,8 +944,8 @@ test('Phase 9.11.2: United CNY Initialization, Collapsible Help, Button Accessib
   const enUnitedHtml = fs.readFileSync(path.resolve(__dirname, '../_site/en/calculators/united-miles-value-calculator/index.html'), 'utf8');
   const zhChaseHtml = fs.readFileSync(path.resolve(__dirname, '../_site/values/chase-ultimate-rewards/index.html'), 'utf8');
   const enChaseHtml = fs.readFileSync(path.resolve(__dirname, '../_site/en/values/chase-ultimate-rewards/index.html'), 'utf8');
-  const enHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/en/index.html'), 'utf8');
-  const zhHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/index.html'), 'utf8');
+  const enHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/index.html'), 'utf8');
+  const zhHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/zh/index.html'), 'utf8');
   const styleCss = fs.readFileSync(path.resolve(__dirname, '../_site/assets/style.css'), 'utf8');
 
   await t.test('A. CNY Initialization & Priority Scenarios', () => {
@@ -1400,8 +1402,8 @@ test('Blog, Contact, About, and Fact-Check Regression Suite', async (t) => {
     const { lastFactChecked } = require('../src/_data/factCheck.js');
     const [y, m] = lastFactChecked.split('-').map(Number);
     const enMonth = ['January','February','March','April','May','June','July','August','September','October','November','December'][m - 1];
-    const zhHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/index.html'), 'utf8');
-    const enHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/en/index.html'), 'utf8');
+    const zhHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/zh/index.html'), 'utf8');
+    const enHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/index.html'), 'utf8');
     assert.ok(zhHomeHtml.includes(`最后事实审核：${y}年${m}月`), 'Chinese home footer must use factCheck date');
     assert.ok(zhHomeHtml.includes(`基准估值表（${y}年${m}月审核）`), 'Chinese home valuation table must use factCheck date');
     assert.ok(enHomeHtml.includes(`Last Fact-Checked: ${enMonth} ${y}`), 'English home footer must use factCheck date');
@@ -1571,11 +1573,11 @@ test('Phase 9.12: Blog Conversion CTA, Beginner Points-to-Miles Converter, Prese
   });
 
   await t.test('3. Global navigation contains /blog/ and /en/blog/, and Chinese homepage dynamically updates unitCashRatio by currency', () => {
-    const zhHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/index.html'), 'utf8');
-    const enHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/en/index.html'), 'utf8');
+    const zhHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/zh/index.html'), 'utf8');
+    const enHomeHtml = fs.readFileSync(path.resolve(__dirname, '../_site/index.html'), 'utf8');
 
-    const zhDom = new JSDOM(zhHomeHtml, { runScripts: 'dangerously', url: 'https://points-miles-calculator.pages.dev/' });
-    const enDom = new JSDOM(enHomeHtml, { runScripts: 'dangerously', url: 'https://points-miles-calculator.pages.dev/en/' });
+    const zhDom = new JSDOM(zhHomeHtml, { runScripts: 'dangerously', url: 'https://points-miles-calculator.pages.dev/zh/' });
+    const enDom = new JSDOM(enHomeHtml, { runScripts: 'dangerously', url: 'https://points-miles-calculator.pages.dev/' });
 
     const zhNavHrefs = Array.from(zhDom.window.document.querySelectorAll('.site-nav nav a')).map(a => a.getAttribute('href'));
     const enNavHrefs = Array.from(enDom.window.document.querySelectorAll('.site-nav nav a')).map(a => a.getAttribute('href'));
@@ -2833,7 +2835,7 @@ test('Phase 2026-11-25 Gatekeeper: Rewritten EN Calculator Titles/Descriptions, 
 
   await t.test('3. Item 3 & 5: Indexed & clicked pages include contextual links to transfer pages and chase-to-hyatt', () => {
     const indexedEnPages = [
-      '../_site/en/index.html',
+      '../_site/index.html',
       '../_site/en/calculators/hotel-points-vs-cash/index.html',
       '../_site/en/calculators/cents-per-point/index.html',
       '../_site/en/calculators/transfer-bonus/index.html',

@@ -129,7 +129,7 @@ async function runAudit() {
   console.log('\n3. Dual UA verification on key pages...');
   const keyPages = [
     '/',
-    '/en/',
+    '/zh/',
     '/en/calculators/points-to-dollars/',
     '/en/calculators/points-vs-cash/',
     '/en/calculators/cents-per-point/',

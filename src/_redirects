@@ -1,6 +1,10 @@
 # Cloudflare Pages redirects (copied to the output root by .eleventy.js).
 # Format: <from> <to> <status>
 
+# 2026-12-05: English homepage moved to the site root; Chinese homepage is /zh/.
+/en/ / 301
+/en / 301
+
 # M6 (2026-12-05): English blog posts moved from pinyin slugs to English slugs.
 /en/blog/yazhouwanlitong-licheng-jiazhi/ /en/blog/asia-miles-value/ 301
 /en/blog/yazhouwanlitong-licheng-jiazhi /en/blog/asia-miles-value/ 301

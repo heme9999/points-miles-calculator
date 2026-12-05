@@ -13,7 +13,8 @@
 {% set isEnglish = currentLang == 'en' %}
 {% set siteName = 'Points & Miles Calculator' if isEnglish else site.name %}
 {% set homeNav = 'Home' if isEnglish else '首页' %}
-{% set homeUrl = '/en/' if isEnglish else '/' %}
+{#- Root / is the English homepage; the Chinese homepage lives at /zh/ -#}
+{% set homeUrl = '/' if isEnglish else '/zh/' %}
 {#- zhPath / enPath override the counterpart URL when the two languages use different slugs; zhOnly = no English version -#}
 {% set zhUrl = site.url ~ (zhPath or (page.url | replace('/en/', '/'))) %}
 {% set enUrl = site.url ~ (enPath or ('/en' ~ page.url if not isEnglish else page.url)) %}
@@ -185,11 +186,11 @@
     </nav>
     <div class="lang-switcher">
       {% if isEnglish %}
-      <a href="{{ '/' if englishOnly else zhUrl }}" hreflang="zh-CN" lang="zh-CN" class="lang-link">中文</a>
+      <a href="{{ (site.url ~ '/zh/') if englishOnly else zhUrl }}" hreflang="zh-CN" lang="zh-CN" class="lang-link">中文</a>
       <a href="{{ enUrl }}" hreflang="en" lang="en" aria-current="page" class="lang-link">English</a>
       {% else %}
       <a href="{{ zhUrl }}" hreflang="zh-CN" lang="zh-CN" aria-current="page" class="lang-link">中文</a>
-      <a href="{{ (site.url ~ '/en/') if zhOnly else enUrl }}" hreflang="en" lang="en" class="lang-link">English</a>
+      <a href="{{ (site.url ~ '/') if zhOnly else enUrl }}" hreflang="en" lang="en" class="lang-link">English</a>
       {% endif %}
     </div>
   </header>
