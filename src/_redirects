@@ -15,3 +15,8 @@
 # it only applies to Chinese domestic cards, so send it to the Chinese original.
 /en/blog/zhaohang-jifen-huan-licheng/ /blog/zhaohang-jifen-huan-licheng/ 301
 /en/blog/zhaohang-jifen-huan-licheng /blog/zhaohang-jifen-huan-licheng/ 301
+
+# 2026-12-05: points-value calculator was never built; the intent is served by
+# the miles/points-to-dollars calculator. Catches typed links and audit tools.
+/en/calculators/points-value/ /en/calculators/points-to-dollars/ 301
+/en/calculators/points-value /en/calculators/points-to-dollars/ 301
