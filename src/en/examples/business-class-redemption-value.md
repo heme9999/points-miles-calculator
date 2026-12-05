@@ -37,6 +37,6 @@ CPP = ($4,250.00 / 70,000) × 100
 
 ## The Result
 
-Even with the $250 in surcharges, the value obtained here is an incredible **6.07 cents per point**. This highlights why saving points for premium cabin redemptions is a favorite strategy among travelers.
+Even with the $250 in surcharges, the value obtained here is an incredible **6.07 cents per point**. This highlights why saving points for premium cabin redemptions is a favorite strategy among travelers. In Star Alliance, redemptions like this often show up on routes such as [long-haul business class booked with Air Canada Aeroplan](/en/values/aeroplan-points/).
 
 See the math in action: [Load this scenario in our Points vs Cash Calculator](/en/calculators/points-vs-cash/?cash=4500&points=70000&taxes=250).
