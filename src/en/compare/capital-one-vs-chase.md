@@ -1,7 +1,8 @@
 ---
 layout: base.njk
-title: "Capital One Miles vs Chase Ultimate Rewards"
-description: "Which travel rewards program is better? Compare Capital One Miles and Chase Ultimate Rewards covering earning structures, travel portals, and transfer partners."
+title: "Capital One vs Chase Points"
+seoTitle: "Capital One vs Chase Points: Which Are Worth More?"
+description: "Capital One vs Chase points compared: flat 2x earning vs bonus categories, 1¢ travel portal value, Points Boost, shared transfer partners and a verdict."
 schemaType: Article
 breadcrumbs:
   - name: Compare
@@ -9,7 +10,7 @@ breadcrumbs:
   - name: Capital One vs Chase
 ---
 
-# Capital One Miles vs Chase Ultimate Rewards
+# Capital One vs Chase Points
 
 ## Overview
 

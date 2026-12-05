@@ -654,7 +654,7 @@ test('Phase 9.11: High-potential page CTR, United Miles Value Calculator, and Am
     assert.strictEqual(title, 'Miles to Dollars Calculator – Estimate Mile Value');
     assert.ok(title.length <= 60, `Title too long: ${title.length}`);
     assert.strictEqual(h1, 'Miles to Dollars Calculator');
-    assert.strictEqual(desc, 'Estimate the travel value of airline miles in seconds. Enter your mileage balance and value per mile to compare low, typical, and high redemption scenarios.');
+    assert.strictEqual(desc, 'How much are your miles worth? Enter a balance (e.g. 50,000 miles) to see low, typical and high dollar values for United, Aeroplan, Avios and Asia Miles.');
     assert.ok(desc.length >= 140 && desc.length <= 165, `Meta description length ${desc.length} out of bounds`);
     assert.ok(directAnswer.includes('Enter any mileage balance to instantly estimate its travel value—no signup required.'));
     assert.ok(!p2dHtml.includes('cash equivalent'), 'Should not contain misleading cash equivalent');
