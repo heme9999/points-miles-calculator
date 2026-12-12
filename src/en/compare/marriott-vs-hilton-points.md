@@ -1,6 +1,7 @@
 ---
 layout: base.njk
 title: "Marriott Bonvoy vs Hilton Honors Points Value: The Ultimate Guide"
+seoTitle: "Marriott vs Hilton Points Value (2026): CPP & Perks Guide"
 description: "Compare Marriott Bonvoy and Hilton Honors points. Understand dynamic pricing, 5th night free rules, and how elite status impacts your point value."
 schemaType: Article
 breadcrumbs:

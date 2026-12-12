@@ -1,6 +1,7 @@
 ---
 layout: base.njk
 title: "Chase Ultimate Rewards vs Amex Membership Rewards: Which is Better in 2026?"
+seoTitle: "Chase UR vs Amex MR (2026): Which Points Are Worth More?"
 description: "Compare Chase Ultimate Rewards and Amex Membership Rewards. Discover transfer partners, ease of earning, and the best value for your travel goals."
 schemaType: Article
 breadcrumbs:

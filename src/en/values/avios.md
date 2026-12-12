@@ -1,6 +1,7 @@
 ---
 layout: base.njk
 title: Avios (British Airways / Qatar) Value & Strategy Guide
+seoTitle: "Avios Points Value (2026): BA & Qatar CPP in GBP & USD"
 description: Master the Avios ecosystem. Discover the best Oneworld short-haul redemptions and learn how to avoid British Airways' massive fuel surcharges.
 schemaType: Article
 eyebrow: Valuations

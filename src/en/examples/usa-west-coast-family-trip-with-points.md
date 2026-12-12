@@ -1,6 +1,7 @@
 ---
 layout: base.njk
 title: "US West Coast 10-Day Family Trip Budget Case Study with Points"
+seoTitle: "US West Coast 10-Day Family Trip with Points: Case Study"
 description: "Detailed case study of a family of three traveling to California for 10 days, applying airline miles and hotel points to reduce cash outlay and maximize redemption value (CPP)."
 schemaType: Article
 eyebrow: Case Study · 04

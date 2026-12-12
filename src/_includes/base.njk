@@ -19,7 +19,11 @@
 {% set zhUrl = site.url ~ (zhPath or (page.url | replace('/en/', '/'))) %}
 {% set enUrl = site.url ~ (enPath or ('/en' ~ page.url if not isEnglish else page.url)) %}
 
-<title>{{ seoTitle or (title ~ ' | ' ~ siteName) }}</title>
+{#- EN: append the 28-char brand suffix only when the base title is short (≤35) and the total stays ≤60; zh keeps its short suffix -#}
+{% set brandedTitle = title ~ ' | ' ~ siteName %}
+{% if isEnglish and ((title | length) > 35 or (brandedTitle | length) > 60) %}{% set brandedTitle = title %}{% endif %}
+{% set fullTitle = seoTitle or brandedTitle %}
+<title>{{ fullTitle }}</title>
 <meta name="description" content="{{ description or site.description }}">
 <meta name="google-site-verification" content="wMz2VDeMwD8R6yiCgJIqFD_wM2wSzrSEauzvCtzKHyw" />
 
@@ -36,7 +40,7 @@
 <link rel="alternate" hreflang="en" href="{{ enUrl }}">
 <link rel="alternate" hreflang="x-default" href="{{ enUrl }}">
 {% endif %}
-<meta property="og:title" content="{{ seoTitle or (title ~ ' | ' ~ siteName) }}">
+<meta property="og:title" content="{{ fullTitle }}">
 <meta property="og:description" content="{{ description or site.description }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:type" content="website">
@@ -45,7 +49,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ seoTitle or (title ~ ' | ' ~ siteName) }}">
+<meta name="twitter:title" content="{{ fullTitle }}">
 <meta name="twitter:description" content="{{ description or site.description }}">
 <meta name="twitter:image" content="{{ site.url }}{{ ogImage or '/assets/og-image.png' }}">
 
@@ -80,13 +84,24 @@
       "@id": "{{ site.url }}{{ page.url }}#{{ schemaType | lower }}",
       "isPartOf": { "@id": "{{ site.url }}/#website" },
       "inLanguage": "{{ currentLang }}",
-      "name": "{{ title | safe }}",
-      "headline": "{{ title | safe }}",
+      "name": {{ title | dump | safe }},
+      {% if schemaType != 'CollectionPage' %}"headline": {{ title | dump | safe }},{% endif %}
       "url": "{{ site.url }}{{ page.url }}",
       "description": "{{ description or site.description }}"
       {% set gitModified = page.inputPath | gitLastmod %}
       {% if gitModified %}
       ,"dateModified": "{{ gitModified }}"
+      {% endif %}
+      {% if schemaType == 'CollectionPage' and collectionItems %}
+      ,"mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": {{ collectionItems | length }},
+        "itemListElement": [
+          {% for item in collectionItems %}
+          { "@type": "ListItem", "position": {{ loop.index }}, "name": {{ item.name | dump | safe }}, "url": "{{ site.url }}{{ item.url }}" }{% if not loop.last %},{% endif %}
+          {% endfor %}
+        ]
+      }
       {% endif %}
       {% if schemaType == 'WebApplication' %}
       ,"applicationCategory": "FinanceApplication",

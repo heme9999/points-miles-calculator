@@ -1,6 +1,7 @@
 ---
 layout: base.njk
 title: "Air Canada Aeroplan vs Avianca LifeMiles: Star Alliance Showdown"
+seoTitle: "Aeroplan vs LifeMiles: Star Alliance Award Showdown"
 description: "Compare Air Canada Aeroplan and Avianca LifeMiles for booking Star Alliance awards. Discover differences in routing rules, surcharges, and stopovers."
 schemaType: Article
 breadcrumbs:
