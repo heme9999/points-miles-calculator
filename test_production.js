@@ -349,7 +349,7 @@ async function runTests() {
     const hreflangZh = doc.querySelector('link[rel="alternate"][hreflang="zh-CN"]')?.getAttribute('href');
     const hreflangEn = doc.querySelector('link[rel="alternate"][hreflang="en"]')?.getAttribute('href');
     const hreflangDefault = doc.querySelector('link[rel="alternate"][hreflang="x-default"]')?.getAttribute('href');
-    const isEnglishOnlyPage = path === '/en/transfer/chase-to-hyatt/';
+    const isEnglishOnlyPage = ['/en/transfer/chase-to-hyatt/', '/en/calculators/avios-calculator/'].includes(path);
     const isChineseOnlyPage = path === '/blog/zhaohang-jifen-huan-licheng/';
 
     if (isEnglishOnlyPage) {

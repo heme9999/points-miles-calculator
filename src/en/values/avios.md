@@ -12,6 +12,8 @@ breadcrumbs:
 <h1>Avios (British Airways / Qatar) Value & Strategy Guide</h1>
 <p class="lead">Avios is the shared currency of British Airways, Qatar Airways, Iberia, and Finnair. Because you can freely transfer Avios between these programs at a 1:1 ratio, it offers incredible flexibility and is widely known as the king of short-haul redemptions.</p>
 
+<div class="callout" style="margin-bottom: 1.5rem;">💡 <strong>Want your balance in pounds?</strong> Use the <a href="/en/calculators/avios-calculator/">Avios Calculator</a> to value any Avios balance in £ or $.</div>
+
 <h2>What is British Airways / Qatar Airways Avios?</h2>
 <p>Avios is the shared currency of British Airways, Qatar Airways, Iberia, and Finnair. Because you can freely transfer Avios between these programs at a 1:1 ratio, it offers incredible flexibility and is widely known as the king of short-haul redemptions. In this guide, we break down its estimated market value, popular redemption sweet spots, and the pitfalls you need to avoid.</p>
 

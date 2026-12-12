@@ -1,0 +1,178 @@
+---
+layout: base.njk
+englishOnly: true
+title: Avios Calculator
+seoTitle: "Avios Calculator – Avios Value in Pounds (£) & Dollars"
+description: "Free Avios calculator: see what your British Airways, Qatar, Iberia or Aer Lingus Avios are worth in pounds or dollars at conservative, baseline and premium-cabin values."
+schemaType: WebApplication
+eyebrow: Tools · 11
+datePublished: "2026-12-12"
+breadcrumbs:
+  - name: Calculators
+    url: /en/calculators/
+  - name: Avios Calculator
+faqItems:
+  - question: How much is 1 Avios worth in pounds?
+    answer: "At our baseline of 1.3¢ per Avios, one Avios is worth about 1.0p (at a reference rate of $1.30 per £1). Economy and cash-plus-Avios redemptions often land below that; business-class reward seats can be worth 1.5p or more."
+  - question: How much are 50,000 Avios worth?
+    answer: "About £500 (roughly $650) at our 1.3¢ baseline. The same balance models at about £385 in a conservative 1.0¢ scenario and about £770 in a 2.0¢ premium-cabin scenario."
+  - question: Are Qatar Avios and British Airways Avios worth the same?
+    answer: "Yes. Avios is one currency shared by British Airways, Qatar Airways, Iberia, Aer Lingus and Finnair, and Avios can be moved between linked accounts at 1:1, so this calculator uses the same value for each. What changes is the redemption: award prices and cash surcharges differ by airline and route."
+  - question: Why does the value depend on the exchange rate?
+    answer: "Our baselines are set in US cents. The pound figure converts that at the reference rate shown in the calculator, which you can edit. Avios themselves have no official cash value in either currency."
+---
+<h1>Avios Calculator</h1>
+<p class="sub">See what your Avios are worth in pounds or dollars. Pick a valuation scenario, switch currency, and edit the exchange rate if you want a different reference.</p>
+
+<div class="direct-answer">
+  <strong>How much are Avios worth?</strong><br>
+  At our December 2026 baseline, <strong>1 Avios ≈ 1.3¢ ≈ 1.0p</strong>, so <strong>10,000 Avios ≈ £100 ($130)</strong>. Avios have no fixed cash value: economy and cash-plus-Avios bookings usually yield less, and business-class reward seats can yield considerably more.
+</div>
+
+<div class="panel">
+  <div class="field">
+    <label for="aviosProgram">Programme<span class="hint">Avios</span></label>
+    <select id="aviosProgram">
+      <option value="ba" selected>British Airways Club</option>
+      <option value="qr">Qatar Airways Privilege Club</option>
+      <option value="ib">Iberia Club</option>
+      <option value="ei">Aer Lingus AerClub</option>
+      <option value="ay">Finnair Plus</option>
+    </select>
+    <div class="unit">All five use the same Avios currency, so the value per Avios is the same; award prices and surcharges differ by airline.</div>
+  </div>
+
+  <div class="field">
+    <label for="aviosBalance">Avios balance<span class="hint">Avios</span></label>
+    <input type="number" id="aviosBalance" value="50000" min="0" step="1000" inputmode="numeric">
+    <div class="preset-buttons">
+      <span style="font-size: 0.85rem; color: #64748b;">Quick balances:</span>
+      <button type="button" class="btn-balance-preset" data-avios="10000">10,000</button>
+      <button type="button" class="btn-balance-preset" data-avios="25000">25,000</button>
+      <button type="button" class="btn-balance-preset" data-avios="50000">50,000</button>
+      <button type="button" class="btn-balance-preset" data-avios="100000">100,000</button>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="field">
+      <label for="aviosCurrency">Currency<span class="hint">£ / $</span></label>
+      <select id="aviosCurrency">
+        <option value="GBP" selected>GBP (£)</option>
+        <option value="USD">USD ($)</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="aviosFx">Reference rate<span class="hint">$ per £1</span></label>
+      <input type="number" id="aviosFx" value="1.30" min="0.5" max="3" step="0.01" inputmode="decimal">
+    </div>
+  </div>
+  <div class="unit">Default $1.30 per £1 reflects early December 2026; edit it to match today's rate. It only affects the pound figures.</div>
+
+  <div class="field">
+    <label for="aviosScenario">Valuation scenario<span class="hint">¢ per Avios</span></label>
+    <select id="aviosScenario">
+      <option value="1.0">Conservative: 1.0¢ (economy, cash + Avios)</option>
+      <option value="1.3" selected>Baseline: 1.3¢ (site valuation)</option>
+      <option value="2.0">Premium cabin: 2.0¢ (business-class reward seat)</option>
+      <option value="custom">Custom value</option>
+    </select>
+    <input type="number" id="aviosCustom" value="1.3" min="0.01" step="any" style="margin-top:10px; display:none;" inputmode="decimal" aria-label="Custom value in US cents per Avios">
+  </div>
+</div>
+
+<div class="ticket" aria-live="polite">
+  <div class="main">
+    <div class="compare">
+      <div class="item">
+        <div class="k">Estimated value</div>
+        <div class="v" id="aviosValue">£500</div>
+      </div>
+      <div class="item">
+        <div class="k">Per Avios</div>
+        <div class="v" id="aviosPer">1.00p</div>
+      </div>
+    </div>
+    <p class="unit" id="aviosExplain" style="margin-top: 10px;"></p>
+  </div>
+</div>
+
+<div class="responsive-table-wrapper" style="margin: 1.5rem 0;">
+  <table class="responsive-table">
+    <thead>
+      <tr><th style="text-align:left;">Scenario</th><th>¢ per Avios</th><th>Value (GBP)</th><th>Value (USD)</th></tr>
+    </thead>
+    <tbody id="aviosTable"></tbody>
+  </table>
+</div>
+
+<div class="article-content prose" style="margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--line);">
+<h2>How the Avios Calculator Works</h2>
+<p>The calculator multiplies your balance by a value per Avios. Our valuations are kept in US cents so they line up with the rest of the site, then converted to pounds at the reference rate you see above:</p>
+<p><code>Value ($) = Avios × (¢ per Avios ÷ 100)</code><br><code>Value (£) = Value ($) ÷ ($ per £1)</code></p>
+<p>Example: 50,000 Avios × 1.3¢ = $650; $650 ÷ 1.30 = <strong>£500</strong>.</p>
+
+<h2>Choosing a Scenario</h2>
+<ul>
+  <li><strong>Conservative (1.0¢ ≈ 0.77p):</strong> short-haul economy, peak dates, or paying part of the fare with Avios. A sensible planning floor.</li>
+  <li><strong>Baseline (1.3¢ ≈ 1.0p):</strong> our published <a href="/en/values/avios/">Avios valuation</a>, within the 1.2¢–1.35¢ range published by OMAAT and TPG.</li>
+  <li><strong>Premium cabin (2.0¢ ≈ 1.54p):</strong> long-haul business-class reward seats where the cash fare is high. Only use it if you would actually book that trip.</li>
+</ul>
+<p>To value one specific booking, enter its cash price, taxes and Avios into the <a href="/en/calculators/cents-per-point/">Cents Per Point Calculator</a>. Carrier surcharges on some British Airways long-haul awards can wipe out much of the value, which a balance-level estimate cannot see.</p>
+
+<h2>Frequently Asked Questions</h2>
+<div class="faq">
+{%- for faq in faqItems %}
+  <details>
+    <summary>{{ faq.question }}</summary>
+    <div><p>{{ faq.answer }}</p></div>
+  </details>
+{%- endfor %}
+</div>
+
+<p class="disclaimer"><em>Last checked: December 2026. Avios have no official cash value; figures are estimates for planning, not financial advice. Exchange rate is a reference and can be edited.</em></p>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var SCEN = [['Conservative', 1.0], ['Baseline', 1.3], ['Premium cabin', 2.0]];
+  function fmt(n, cur) {
+    return (cur === 'GBP' ? '£' : '$') + Math.round(n).toLocaleString('en-GB');
+  }
+  function num(id, fallback) {
+    var v = parseFloat($(id).value);
+    return isFinite(v) && v >= 0 ? v : fallback;
+  }
+  function cents() {
+    var s = $('aviosScenario').value;
+    return s === 'custom' ? num('aviosCustom', 0) : parseFloat(s);
+  }
+  function render() {
+    var avios = num('aviosBalance', 0);
+    var fx = num('aviosFx', 1.30) || 1.30;
+    var cur = $('aviosCurrency').value;
+    var c = cents();
+    var usd = avios * c / 100;
+    var val = cur === 'GBP' ? usd / fx : usd;
+    $('aviosValue').textContent = fmt(val, cur);
+    $('aviosPer').textContent = cur === 'GBP' ? (c / fx).toFixed(2) + 'p' : c.toFixed(2) + '¢';
+    $('aviosExplain').textContent = avios.toLocaleString('en-GB') + ' Avios × ' + c + '¢ = $' + Math.round(usd).toLocaleString('en-US') +
+      (cur === 'GBP' ? ' ÷ ' + fx + ' = ' + fmt(val, 'GBP') : '') + ' (estimate, not a cash value)';
+    $('aviosTable').innerHTML = SCEN.map(function (r) {
+      var u = avios * r[1] / 100;
+      return '<tr><td>' + r[0] + '</td><td>' + r[1].toFixed(1) + '¢</td><td>' + fmt(u / fx, 'GBP') + '</td><td>' + fmt(u, 'USD') + '</td></tr>';
+    }).join('');
+  }
+  $('aviosScenario').addEventListener('change', function () {
+    $('aviosCustom').style.display = this.value === 'custom' ? 'block' : 'none';
+    render();
+  });
+  ['aviosBalance', 'aviosFx', 'aviosCustom'].forEach(function (id) { $(id).addEventListener('input', render); });
+  ['aviosCurrency', 'aviosProgram'].forEach(function (id) { $(id).addEventListener('change', render); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-avios]'), function (b) {
+    b.addEventListener('click', function () { $('aviosBalance').value = b.getAttribute('data-avios'); render(); });
+  });
+  render();
+})();
+</script>

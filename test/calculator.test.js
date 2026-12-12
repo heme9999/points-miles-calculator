@@ -2834,7 +2834,7 @@ test('Phase 2026-11-25 Gatekeeper: Rewritten EN Calculator Titles/Descriptions, 
 
     const sitemap = fs.readFileSync(path.resolve(__dirname, '../_site/sitemap.xml'), 'utf8');
     const urls = Array.from(sitemap.matchAll(/<loc>(.*?)<\/loc>/g)).map(m => m[1]);
-    assert.strictEqual(urls.length, 118, 'Sitemap must have 118 URLs including chase-to-hyatt EN (119 minus EN CMB post withdrawn in M6)');
+    assert.strictEqual(urls.length, 119, 'Sitemap must have 119 URLs (118 + EN avios-calculator added 2026-12-12)');
     assert.ok(urls.includes('https://points-miles-calculator.pages.dev/en/transfer/chase-to-hyatt/'));
   });
 
