@@ -4,7 +4,7 @@ title: 航空里程值多少钱？里程估值指南
 description: 探索如何评估航空里程的价值。了解为什么里程没有固定的现金价值，以及经济舱、商务舱和短途航班如何影响你的兑换价值。
 schemaType: Article
 breadcrumbs:
-  - name: Guides
+  - name: 指南
     url: /guides/
   - name: 航空里程价值
 ---

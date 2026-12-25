@@ -1129,6 +1129,9 @@ h3 + .faq, h2 + .faq {
 .responsive-table tr:nth-child(even) td {
   background: #fafafa;
 }
+.responsive-table a {
+  color: #1d4ed8;
+}
 
 /* Case Study Callout Box */
 .case-card {

@@ -43,7 +43,7 @@
 <meta property="og:title" content="{{ fullTitle }}">
 <meta property="og:description" content="{{ description or site.description }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{{ 'article' if schemaType == 'Article' else 'website' }}">
 <meta property="og:site_name" content="{{ siteName }}">
 <meta property="og:image" content="{{ site.url }}{{ ogImage or '/assets/og-image.png' }}">
 <meta property="og:image:width" content="1200">
@@ -225,11 +225,13 @@
   </nav>
   {% endif %}
 
+  <main id="main-content">
   {% if eyebrow %}
   <div class="eyebrow">{{ eyebrow }}</div>
   {% endif %}
-  
+
   {{ content | safe }}
+  </main>
 
   <footer class="site-footer">
     <div class="footer-columns">
@@ -237,7 +239,10 @@
         <strong class="footer-col-title">{% if isEnglish %}Tools & Resources{% else %}工具与资源{% endif %}</strong>
         <a href="{{ '/en/calculators/' if isEnglish else '/calculators/' }}">{% if isEnglish %}All Calculators{% else %}全部计算器{% endif %}</a>
         <a href="{{ '/en/values/' if isEnglish else '/values/' }}">{% if isEnglish %}Points Valuations{% else %}积分估值目录{% endif %}</a>
-        <a href="{{ '/en/blog/' if isEnglish else '/blog/' }}">{% if isEnglish %}Blog & Case Studies{% else %}实战博客专栏{% endif %}</a>
+        <a href="{{ '/en/guides/' if isEnglish else '/guides/' }}">{% if isEnglish %}Guides{% else %}积分指南{% endif %}</a>
+        <a href="{{ '/en/examples/' if isEnglish else '/examples/' }}">{% if isEnglish %}Worked Examples{% else %}示例测算{% endif %}</a>
+        <a href="{{ '/en/compare/' if isEnglish else '/compare/' }}">{% if isEnglish %}Program Comparisons{% else %}积分计划对比{% endif %}</a>
+        <a href="{{ '/en/blog/' if isEnglish else '/blog/' }}">{% if isEnglish %}Blog{% else %}实战博客专栏{% endif %}</a>
         <a href="{{ '/en/guides/how-to-calculate-point-value/' if isEnglish else '/guides/how-to-calculate-point-value/' }}">{% if isEnglish %}How to Calculate CPP{% else %}如何计算积分价值 (CPP){% endif %}</a>
       </div>
       <div class="footer-col">

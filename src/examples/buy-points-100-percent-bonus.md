@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: 官方买分 100% 加赠活动计算案例
-description: 通过真实案例展示如何计算 100% 加赠活动下的买分成本，并判断买分是否真正划算。
+description: 通过示例测算展示如何计算 100% 加赠活动下的买分成本，并判断买分是否真正划算。
 schemaType: Article
 breadcrumbs:
   - name: 案例分析

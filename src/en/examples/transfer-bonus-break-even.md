@@ -28,9 +28,9 @@ Imagine you want to book a one-way business class flight to Europe.
 
 Without a bonus, you need to transfer the exact amount of miles required:
 *   **Credit Card Points Required:** 60,000 points
-*   **Redemption Value (CPP):** ($2,500 - $150) / 60,000 × 100 = **3.91 CPP**
+*   **Redemption Value (CPP):** ($2,500 - $150) / 60,000 × 100 = **3.92 CPP**
 
-*Your credit card points are worth 3.91 cents each for this specific redemption.*
+*Your credit card points are worth 3.92 cents each for this specific redemption.*
 
 ## With a 20% Transfer Bonus
 
@@ -39,7 +39,7 @@ If your credit card is offering a 20% transfer bonus to this specific airline:
 *   **Credit Card Points Required:** 50,000 points
 *   **Redemption Value (CPP):** ($2,500 - $150) / 50,000 × 100 = **4.70 CPP**
 
-*By utilizing the 20% bonus, you save 10,000 credit card points, boosting your redemption value from 3.91 CPP to 4.70 CPP.*
+*By utilizing the 20% bonus, you save 10,000 credit card points, boosting your redemption value from 3.92 CPP to 4.70 CPP.*
 
 ## With a 30% Transfer Bonus
 
@@ -52,7 +52,7 @@ If your credit card is offering a 30% transfer bonus to this specific airline:
 
 Just because there is a transfer bonus does not mean the redemption is automatically a good deal. 
 
-If the same flight only cost $300 in cash, your redemption value (even with a 30% bonus) would be a dismal **0.31 CPP** (($300 - $150) / 47,000). You are much better off paying cash and saving your flexible credit card points.
+If the same flight only cost $300 in cash, your redemption value (even with a 30% bonus) would be a dismal **0.32 CPP** (($300 - $150) / 47,000). You are much better off paying cash and saving your flexible credit card points.
 
 **Crucial Warning:**
 *   **Transfers are irreversible:** Once you transfer points from a flexible credit card program to an airline or hotel, you cannot transfer them back.

@@ -163,11 +163,11 @@ breadcrumbs:
     </ul>
   </div>
 
-  <h2>Detailed Decision Case Studies</h2>
+  <h2>Worked Decision Examples</h2>
   <ul>
-    <li><a href="/en/examples/points-vs-cash-economy-flight/">Economy Flight Case Study: Points or Cash?</a></li>
-    <li><a href="/en/examples/business-class-redemption-value/">Business Class Case Study: Outsized Value</a></li>
-    <li><a href="/en/examples/hotel-points-vs-cash/">Hotel Points Case Study: Waived Resort Fees</a></li>
+    <li><a href="/en/examples/points-vs-cash-economy-flight/">Economy Flight Example: Points or Cash?</a></li>
+    <li><a href="/en/examples/business-class-redemption-value/">Business Class Example: Outsized Value</a></li>
+    <li><a href="/en/examples/hotel-points-vs-cash/">Hotel Points Example: Waived Resort Fees</a></li>
   </ul>
   
   <p class="disclaimer" style="margin-top: 30px; font-size: 0.85em; color: #64748b;"><em>Last Fact-Checked: August 2026. Calculator results are for informational comparison and do not guarantee award seat availability or live airline pricing.</em></p>
@@ -264,6 +264,11 @@ breadcrumbs:
   parseParam('forgone', 'forgoneValue');
   parseParam('bonus', 'transferBonus', 1000);
   parseParam('valuation', 'personalValuation', 1000);
+  // A prefilled link that omits `forgone` means none; the field's default is a sample
+  // amount for manual entry and must match the active currency.
+  if (!params.has('forgone')) {
+    $('forgoneValue').value = params.has('cash') ? '0' : (currentCurrency === 'USD' ? '20' : '200');
+  }
   if (!params.has('valuation')) {
     $('personalValuation').value = currentCurrency === 'USD' ? '1.5' : '0.105';
   }

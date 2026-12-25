@@ -45,7 +45,7 @@ function computeSimilarity(text1, text2) {
   return similarity;
 }
 
-const enHome = fs.readFileSync('_site/en/index.html', 'utf8');
+const enHome = fs.readFileSync('_site/index.html', 'utf8');
 const pvc = fs.readFileSync('_site/en/calculators/points-vs-cash/index.html', 'utf8');
 const amex = fs.readFileSync('_site/en/values/amex-membership-rewards/index.html', 'utf8');
 const chase = fs.readFileSync('_site/en/values/chase-ultimate-rewards/index.html', 'utf8');
@@ -76,8 +76,8 @@ if (!pvc.includes('When Paying Cash May Be Better')) {
   console.error('[FAIL] Points-vs-Cash missing "When paying cash may be better"'); failures++;
 }
 const hotelPvc = fs.readFileSync('_site/en/calculators/hotel-points-vs-cash/index.html', 'utf8');
-if (!hotelPvc.includes('When Cash May Still Be Better')) {
-  console.error('[FAIL] Hotel-Points-vs-Cash missing "When cash may still be better"'); failures++;
+if (!hotelPvc.includes('Key Considerations When Valuing Hotel Points vs Cash')) {
+  console.error('[FAIL] Hotel-Points-vs-Cash missing key-considerations section'); failures++;
 }
 if (!amex.includes('Transfer Partners')) {
    // Wait, I didn't use that exact heading. I'll just check if it's there
@@ -93,7 +93,7 @@ if (h1sHome.length !== 1) {
 if (!enHome.includes('id="milesRatio" value="1"')) {
   console.error('[FAIL] English Home transfer ratio default is not 1'); failures++;
 }
-const zhHome = fs.readFileSync('_site/index.html', 'utf8');
+const zhHome = fs.readFileSync('_site/zh/index.html', 'utf8');
 if (!zhHome.includes('id="milesRatio" value="3"')) {
   console.error('[FAIL] Chinese Home transfer ratio default is not 3'); failures++;
 }

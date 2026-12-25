@@ -4,6 +4,7 @@ title: Chase Ultimate Rewards (UR) Points Value Guide
 seoTitle: "Chase Points Value: How Much Are UR Points Worth?"
 description: Estimate Chase Ultimate Rewards points value by redemption method, including cash back, Chase Travel, Points Boost and transfer partners.
 schemaType: Article
+datePublished: "2026-08-14"
 eyebrow: Valuations
 breadcrumbs:
   - name: Points Valuations
@@ -120,6 +121,14 @@ breadcrumbs:
 </div>
 
 <p style="margin-top: 1.5rem;">For a detailed breakdown of how this ecosystem compares to its main competitor, read our guide on <a href="/en/compare/capital-one-vs-chase/">Capital One Miles vs Chase Ultimate Rewards</a>.</p>
+
+<h2>Worked Example 1: One Hyatt Night, Two Chase Cards</h2>
+<p><em>Illustrative numbers, not a live quote.</em> A Category 5 Hyatt night is at the Low level, <strong>20,000 points</strong>, and the cash rate is <strong>$390 including tax</strong>. Each Hyatt point is worth $390 ÷ 20,000 × 100 = <strong>1.95¢</strong>. With a Sapphire Reserve the transfer is 1:1, so you use 20,000 Chase points and each one also returns 1.95¢. With a Sapphire Preferred the ratio is 4:3: you need 26,667 points, rounded up to 27,000, and each one returns $390 ÷ 27,000 × 100 = <strong>1.44¢</strong>, slightly below our 1.5¢ baseline. The same room is a good transfer on one card and a marginal one on the other.</p>
+<p><a href="/en/calculators/hotel-points-vs-cash/?prog=hyatt&nights=1&cash=390&points=20000&fees=0&currency=USD">Open this night in the Hotel Points vs Cash Calculator →</a></p>
+
+<h2>Worked Example 2: United Transfer or Points Boost?</h2>
+<p><em>Illustrative.</em> A domestic economy ticket costs <strong>$330</strong>, or <strong>22,000 United miles plus $5.60</strong>. Transferring at 1:1 returns ($330 − $5.60) ÷ 22,000 × 100 = <strong>1.47¢</strong> per Chase point. In Chase Travel at the 1.0¢ base value the same ticket costs 33,000 points, so the transfer is clearly better. If that flight happens to have a 1.5¢ Points Boost offer, the portal needs only 22,000 points, with no separate taxes and no award seat to find. Check the portal price before you transfer.</p>
+<p><a href="/en/calculators/points-vs-cash/?cash=330&points=22000&taxes=5.6&currency=USD">Check this ticket in the Points vs Cash Calculator →</a></p>
 
 <h2>Important Guidelines Before Transferring</h2>
 <p>When you decide that transferring to a partner offers the best value, keep these rules in mind:</p>

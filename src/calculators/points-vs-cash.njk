@@ -239,6 +239,11 @@ breadcrumbs:
   parseParam('forgone', 'forgoneValue');
   parseParam('bonus', 'transferBonus', 1000);
   parseParam('valuation', 'personalValuation', 1000);
+  // A prefilled link that omits `forgone` means none; the field's default is a sample
+  // amount for manual entry and must match the active currency.
+  if (!params.has('forgone')) {
+    $('forgoneValue').value = params.has('cash') ? '0' : (currentCurrency === 'USD' ? '20' : '200');
+  }
   if (!params.has('valuation')) {
     $('personalValuation').value = currentCurrency === 'USD' ? '1.5' : '0.105';
   }

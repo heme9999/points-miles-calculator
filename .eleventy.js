@@ -48,7 +48,9 @@ function pageLastmod(inputPath) {
   let src = "";
   try { src = fs.readFileSync(rel, "utf8"); } catch (e) { /* ignore */ }
   for (const dep of DATA_DEPS) {
-    if (new RegExp(`\\b${dep}\\b`).test(src)) dates.push(gitLastCommitDate(`src/_data/${dep}.js`));
+    // Only a real Nunjucks reference ({{ dep… }} / {% … dep … %}) makes the page depend on
+    // the data file; a plain-English mention (e.g. "valuations" in prose) must not.
+    if (new RegExp(`(\\{\\{|\\{%)[^}]*\\b${dep}\\b`).test(src)) dates.push(gitLastCommitDate(`src/_data/${dep}.js`));
   }
   const valid = dates.filter(Boolean).sort();
   return valid.length ? valid[valid.length - 1] : null;

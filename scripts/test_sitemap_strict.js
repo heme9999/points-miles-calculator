@@ -56,11 +56,11 @@ async function runTests() {
     failures++;
   }
 
-  if (urls.length !== 106) {
-    console.error(`[FAIL] Expected 106 URLs, found ${urls.length}`);
+  if (urls.length !== 119) {
+    console.error(`[FAIL] Expected 119 URLs, found ${urls.length}`);
     failures++;
   } else {
-    console.log(`[PASS] URL count is exactly 106`);
+    console.log(`[PASS] URL count is exactly 119`);
   }
 
   const locs = new Set();

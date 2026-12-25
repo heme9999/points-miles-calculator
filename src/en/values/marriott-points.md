@@ -3,6 +3,7 @@ layout: base.njk
 title: Marriott Bonvoy Points Value & Redemption Guide
 description: Evaluate your Marriott Bonvoy points under dynamic pricing. Learn how to use the Stay for 5, Pay for 4 benefit to increase your redemption value.
 schemaType: Article
+datePublished: "2026-08-14"
 eyebrow: Valuations
 breadcrumbs:
   - name: Points Valuations
@@ -10,45 +11,45 @@ breadcrumbs:
   - name: Marriott Bonvoy
 ---
 <h1>Marriott Bonvoy Points Value & Redemption Guide</h1>
-<p class="lead">Marriott Bonvoy is the loyalty program for Marriott International, the largest hotel chain in the world. While it boasts an unmatched global footprint, the points program has suffered from significant devaluations and a transition to dynamic pricing.</p>
+<p class="lead">Marriott Bonvoy has no award chart: the points price of a night follows the cash rate. That makes most Marriott redemptions land close to the same value, and it means the two levers that actually move your number are the fifth free night and the cash fees Marriott does not waive.</p>
 
-<h2>What is Marriott Bonvoy?</h2>
-<p>Marriott Bonvoy is the loyalty program for Marriott International, the largest hotel chain in the world. While it boasts an unmatched global footprint, the points program has suffered from significant devaluations and a transition to dynamic pricing. In this guide, we break down its estimated market value, popular redemption sweet spots, and the pitfalls you need to avoid.</p>
+<h2>Our Marriott Baseline: 0.7¢ per Point</h2>
+<p>We value Marriott Bonvoy points at <strong>0.7¢ each</strong>, which matches the 0.7¢ published by both TPG and OMAAT (see sources below). At 0.7¢, a $200 night corresponds to about 28,600 points; a hotel asking 40,000 points for that night returns only 0.5¢. Treat anything above 0.9¢ as a strong Marriott redemption and anything under 0.6¢ as a reason to pay cash.</p>
 
-<h2>Benchmark Valuation (CPP)</h2>
-<div class="callout">
-  <strong>Editorial Disclaimer:</strong> Loyalty points and miles do not have a fixed, legal cash value. The valuations below are editorial estimates based on industry consensus and real-world redemption data.
+<h2>Marriott Rules That Change the Result</h2>
+<div class="responsive-table-wrapper">
+<table class="responsive-table" style="text-align: left;">
+  <thead><tr><th>Rule</th><th>Effect on your value</th></tr></thead>
+  <tbody>
+    <tr><td>Dynamic pricing, no published chart</td><td>Expensive dates cost more points too, so peak nights rarely produce outsized value.</td></tr>
+    <tr><td>Stay for 5, Pay for 4 (all members)</td><td>On five consecutive award nights, the lowest-priced night is free. That lifts CPP by up to 25% on a five-night stay.</td></tr>
+    <tr><td>Resort and destination fees are not waived</td><td>You pay these in cash at checkout even on a full-points stay, so they count as out-of-pocket cost.</td></tr>
+    <tr><td>Transfers to airlines at 3:1</td><td>60,000 Marriott points become 25,000 miles at most partners (20,000 plus a 5,000-mile bonus). A useful outlet, but usually worth less than 0.7¢ per Marriott point.</td></tr>
+  </tbody>
+</table>
 </div>
-<p>Our baseline value for Marriott Bonvoy is <strong>0.7¢ per point</strong>, which matches the 0.7¢ published by both TPG and OMAAT (see sources below).</p>
-<p>When you actually redeem your points, the value you get (Cents Per Point, or CPP) will fall into one of three categories:</p>
-<ul>
-  <li><strong>Poor Redemptions (Below Baseline)</strong>: This usually happens when redeeming points for statement credits, merchandise (like Apple products), or off-peak economy flights that are already very cheap in cash.</li>
-  <li><strong>Standard Redemptions (At Baseline)</strong>: Redeeming for standard economy flights on popular dates or mid-tier business hotels. This is the most common use case.</li>
-  <li><strong>Outsized Value (Above Baseline)</strong>: Typically achieved when redeeming for international First or Business Class, extremely expensive last-minute flights, or ultra-luxury resorts. This is where the true power of points lies.</li>
-</ul>
 
-<h2>Sweet Spots and Redemption Examples</h2>
-<p>Some of the most popular and lucrative ways to use Marriott Bonvoy include:</p>
-<p><em>Booking aspirational properties in places like the Maldives or Bora Bora, or using points during peak events (like New Year's Eve). Utilizing the "Stay for 5, Pay for 4" benefit on award bookings.</em></p>
+<h2>Worked Example 1: Five-Night Beach Stay with a Resort Fee</h2>
+<p><em>Illustrative numbers, not a live quote.</em> Five nights at a beach resort price at 60,000, 60,000, 62,000, 64,000 and 70,000 points. The lowest night (60,000) is removed, so you pay <strong>256,000 points</strong>. The cash price for the same five nights is <strong>$2,350</strong> including tax, and the resort fee is <strong>$45 per night</strong>, or $225 in cash on either booking.</p>
+<p>Because the resort fee is charged on both bookings, it cancels out: the cash booking totals $2,575 and the points booking still costs $225 in cash. The points save you $2,350. CPP = $2,350 ÷ 256,000 × 100 = <strong>0.92¢</strong>, above our 0.7¢ baseline. Without the fifth night free the same stay would cost 316,000 points and produce 0.74¢.</p>
+<p><a href="/en/calculators/hotel-points-vs-cash/?prog=marriott&nights=5&cash=2575&points=256000&fees=225&currency=USD">Run this stay in the Hotel Points vs Cash Calculator →</a></p>
+<p>A common mistake is to subtract the resort fee from the points booking but leave it out of the cash total. That makes points look $225 worse than they are. Enter the full cash checkout total and the cash you still owe on the award, and the fee drops out of the comparison.</p>
 
-<h3>How to verify your own redemption?</h3>
-<p>Never blindly trust online valuations. Before you book, verify the math yourself:</p>
-<ol>
-  <li>Find the <strong>real cash price</strong> you would actually be willing to pay for the flight or hotel.</li>
-  <li>Note the <strong>points required</strong> AND any <strong>cash taxes/fees</strong> you must pay.</li>
-  <li>Plug those numbers into our free tools:</li>
-</ol>
-<ul>
-  <li>👉 <a href="/en/calculators/cents-per-point/">CPP Calculator</a> (Quick value check)</li>
-  <li>👉 <a href="/en/calculators/points-vs-cash/">Advanced Points vs Cash Calculator</a> (Factors in hidden costs for a final verdict)</li>
-</ul>
-<p>If your calculated CPP is higher than the baseline value above, and you actually need the travel, you are getting a great deal.</p>
+<h2>Worked Example 2: A One-Night City Stay That Fails the Test</h2>
+<p><em>Illustrative.</em> A downtown hotel charges <strong>$210</strong> for a Tuesday night or <strong>36,000 points</strong>. CPP = $210 ÷ 36,000 × 100 = <strong>0.58¢</strong>. That is below the baseline, and a cash stay would also earn Marriott points and elite night credit. Pay cash.</p>
 
-<h2>Risks and Pitfalls</h2>
+<h2>Worked Example 3: Transferring Marriott Points to an Airline</h2>
+<p><em>Illustrative.</em> You hold 60,000 Marriott points and need 25,000 airline miles to finish an award. At 3:1 with the 5,000-mile bonus, 60,000 Marriott points become exactly 25,000 miles. If that award saves you $350 in cash, each Marriott point produced $350 ÷ 60,000 × 100 = <strong>0.58¢</strong>. The transfer makes sense when the alternative is a cash ticket you would buy anyway, but it rarely beats using the points on a hotel night valued at 0.7¢ or more.</p>
+<p><a href="/en/calculators/points-to-miles-converter/">Compare transfer outcomes in the Points to Miles Converter →</a></p>
+
+<h2>Free Night Awards and Top-Offs</h2>
+<p>Marriott co-branded cards issue annual free night awards capped at a points level (for example 35,000 or 50,000 points). Since March 12, 2026 you can add up to 25,000 of your own points (previously 15,000) to use a certificate at a more expensive hotel. A certificate used on a $400 night delivers far more than its cap suggests, so save certificates for high cash-rate nights and pay points or cash for cheap ones.</p>
+
+<h2>Marriott-Specific Pitfalls</h2>
 <ul>
-  <li><strong>Devaluation Risk</strong>: Points are like currency that pays no interest and is subject to inflation. Airlines and hotels frequently devalue their programs. Our advice is to "Earn and Burn"—do not hoard points as a long-term investment.</li>
-  <li><strong>Phantom Availability</strong>: Seeing an award seat doesn't guarantee you can book it. Marriott has retired its award charts in favor of dynamic pricing. Most of the time, the point price is strictly tethered to the cash rate, making it very difficult to find outsized value.</li>
-  <li><strong>One-Way Transfers</strong>: If these are credit card points, transferring them to an airline or hotel is <strong>irreversible</strong>. Never transfer points until you have confirmed award availability. Use our <a href="/en/calculators/transfer-bonus/">Transfer Bonus Calculator</a> to transfer the exact right amount.</li>
+  <li><strong>Peak pricing on events</strong>: holiday weekends can price well above the usual range, and the cash rate rises with them, so CPP rarely improves.</li>
+  <li><strong>Fees outside the room rate</strong>: parking, resort fees and some local taxes stay in cash. Always compare the full checkout total.</li>
+  <li><strong>Points expire after 24 months of inactivity</strong>: any earning or redemption resets the clock.</li>
 </ul>
 
 <h2>Data Sources and Last Fact-Checked</h2>

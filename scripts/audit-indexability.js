@@ -115,7 +115,7 @@ async function runAudit() {
     const linkMap = {}; // target -> Set of sources
     urls.forEach(u => { linkMap[u] = new Set(); });
 
-    // Fetch and parse all 106 URLs
+    // Fetch and parse all sitemap URLs
     for (const prodUrl of urls) {
       const localPath = prodUrl.replace('https://points-miles-calculator.pages.dev', '');
       const localUrl = `${BASE_URL}${localPath}`;

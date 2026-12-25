@@ -33,7 +33,7 @@ Our [Points vs Cash Calculator](/en/calculators/points-vs-cash/) accounts for th
 - **Award Taxes (Taxes & Fees)**: Some airlines (like British Airways or Emirates) pass on exorbitant fuel surcharges (YQ) on award tickets, which can destroy the value of your redemption. Both our CPP Calculator and Points vs Cash Calculator deduct these cash fees.
 - **Forgone Earnings**: If you buy a $1,000 ticket, you might earn 5,000 miles (worth roughly $50). When you redeem miles, you miss out on earning those 5,000 miles. That $50 is factored into our Points vs Cash Calculator.
 
-## A Real-World Example
+## An Illustrative Example
 
 Suppose you want to book a Business Class flight from Los Angeles to Tokyo on Japan Airlines:
 - **Cash Price**: $5,000

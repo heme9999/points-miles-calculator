@@ -4,7 +4,7 @@ title: 什么是 Cents Per Point (CPP)？如何计算积分价值？
 description: 了解 CPP 的定义，如何计算机票和酒店的 Cents Per Point，以及为什么不应使用虚高的现金价格来计算。
 schemaType: Article
 breadcrumbs:
-  - name: Guides
+  - name: 指南
     url: /guides/
   - name: 什么是 CPP
 ---

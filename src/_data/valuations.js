@@ -11,7 +11,7 @@ const valuations = [
   {
     programId: "chase_ur",
     programName: "Chase Ultimate Rewards (UR)",
-    valueUsdCentsPerPoint: 2.0,
+    valueUsdCentsPerPoint: 1.5,
     valuationType: "flexible_bank_points",
     sourceName: "Editorial Benchmark (TPG/OMAAT)",
     sourceUrl: "https://thepointsguy.com/loyalty-programs/monthly-valuations/",
@@ -22,7 +22,7 @@ const valuations = [
   {
     programId: "amex_mr",
     programName: "American Express Membership Rewards (MR)",
-    valueUsdCentsPerPoint: 2.0,
+    valueUsdCentsPerPoint: 1.5,
     valuationType: "flexible_bank_points",
     sourceName: "Editorial Benchmark (TPG/OMAAT)",
     sourceUrl: "https://onemileatatime.com/guides/value-frequent-flyer-miles/",
@@ -33,18 +33,18 @@ const valuations = [
   {
     programId: "capital_one",
     programName: "Capital One Miles",
-    valueUsdCentsPerPoint: 1.85,
+    valueUsdCentsPerPoint: 1.5,
     valuationType: "flexible_bank_points",
     sourceName: "Editorial Benchmark",
     sourceUrl: "https://thepointsguy.com/loyalty-programs/monthly-valuations/",
     lastVerified: "2026-12-05",
-    notes: "Broad 1:1 transfer partners with purchase eraser baseline flexibility.",
+    notes: "Mostly 1:1 transfer partners (EVA Air and Emirates 2:1.5, Accor 2:1) plus a 1.0¢ travel purchase eraser.",
     isIllustrative: true
   },
   {
     programId: "citi_typ",
     programName: "Citi ThankYou Points (TYP)",
-    valueUsdCentsPerPoint: 1.8,
+    valueUsdCentsPerPoint: 1.4,
     valuationType: "flexible_bank_points",
     sourceName: "Editorial Benchmark",
     sourceUrl: "https://thepointsguy.com/loyalty-programs/monthly-valuations/",
@@ -77,12 +77,12 @@ const valuations = [
   {
     programId: "hilton",
     programName: "Hilton Honors",
-    valueUsdCentsPerPoint: 0.55,
+    valueUsdCentsPerPoint: 0.5,
     valuationType: "hotel_points",
     sourceName: "Editorial Benchmark",
     sourceUrl: "https://thepointsguy.com/loyalty-programs/monthly-valuations/",
     lastVerified: "2026-12-05",
-    notes: "Dynamic pricing, 5th night free for Silver+ elite members, no resort fees on awards.",
+    notes: "Dynamic pricing; 5th night free for Silver, Gold and Diamond members; resort fees waived on standard room rewards.",
     isIllustrative: true
   },
   {
@@ -99,12 +99,23 @@ const valuations = [
   {
     programId: "avios",
     programName: "British Airways / Qatar Avios",
-    valueUsdCentsPerPoint: 1.4,
+    valueUsdCentsPerPoint: 1.3,
     valuationType: "airline_miles",
     sourceName: "Editorial Benchmark",
     sourceUrl: "https://thepointsguy.com/loyalty-programs/monthly-valuations/",
     lastVerified: "2026-12-05",
     notes: "Distance-based chart best for direct short-haul flights.",
+    isIllustrative: true
+  },
+  {
+    programId: "united",
+    programName: "United MileagePlus",
+    valueUsdCentsPerPoint: 1.2,
+    valuationType: "airline_miles",
+    sourceName: "Editorial Benchmark",
+    sourceUrl: "https://thepointsguy.com/loyalty-programs/monthly-valuations/",
+    lastVerified: "2026-12-05",
+    notes: "Dynamic pricing on United flights; 1:1 transfers from Chase Ultimate Rewards.",
     isIllustrative: true
   },
   // Benchmark scenarios for general calculators

@@ -33,4 +33,3 @@ breadcrumbs:
 - **[万豪 (Marriott)](/values/marriott-points/)**：在积分兑换时，**不免除**度假村费（少数特定品牌除外）。这意味着你依然需要用现金支付这笔隐藏费用。
 
 想要精准计算这些复杂因素，建议使用我们的 [酒店积分 vs 现金高级计算器](/calculators/hotel-points-vs-cash/)，它会自动帮你处理税费并对比最真实的现金差额。
-"

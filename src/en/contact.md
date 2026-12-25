@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: Contact Us
-description: Get in touch with Points & Miles Calculator. Send your feedback, report valuation updates, or submit bug reports to creator peter.
+description: Get in touch with Points & Miles Calculator. Send your feedback, report valuation updates, or submit bug reports to creator Peter.
 schemaType: ContactPage
 breadcrumbs:
   - name: Contact Us
@@ -13,7 +13,7 @@ We are always looking for ways to improve Points & Miles Calculator. Whether you
 
 ## How to Reach the Creator
 
-This project is independently built and maintained by **peter**, a frequent flyer enthusiast and software developer. You can reach peter directly at:
+This project is independently built and maintained by **Peter**, a frequent flyer enthusiast and software developer. You can reach Peter directly at:
 
 <p style="font-size:1.15rem; margin:16px 0;"><a href="mailto:mayday0064@gmail.com"><strong>mayday0064@gmail.com</strong></a></p>
 
@@ -37,4 +37,4 @@ Loyalty program rules, transfer bonuses, and carrier surcharges change frequentl
 - **No Personalized Award Booking or Travel Consulting**: Points & Miles Calculator is an educational, self-service math tool. Due to time constraints, we cannot offer personalized trip planning, custom itinerary searching, or individual credit card advice.
 - **Never Share Sensitive Credentials**: For your own security, **never send credit card numbers, CVVs, passwords, airline account numbers, or personal identity details** in your email. We will never ask for your confidential financial information.
 
-Thank you for helping us maintain an accurate, objective, and ad-free-from-affiliate-bias resource for travelers worldwide!
+Thank you for helping us maintain an accurate and objective resource, independent and free from affiliate bias, for travelers worldwide!

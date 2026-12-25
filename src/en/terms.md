@@ -50,7 +50,7 @@ Unlike commercial travel blogs that inflate point valuations to encourage high-c
 
 ## 5. Limitation of Liability
 
-To the fullest extent permitted by applicable law, Points & Miles Calculator and its creator, peter, disclaim all liability for any direct, indirect, incidental, special, consequential, or punitive damages resulting from your use of, or inability to use, this Site. This includes, without limitation, losses arising from expired points, missed award flight redemptions, booking errors, or adverse changes in program rules.
+To the fullest extent permitted by applicable law, Points & Miles Calculator and its creator, Peter, disclaim all liability for any direct, indirect, incidental, special, consequential, or punitive damages resulting from your use of, or inability to use, this Site. This includes, without limitation, losses arising from expired points, missed award flight redemptions, booking errors, or adverse changes in program rules.
 
 ---
 
@@ -58,4 +58,4 @@ To the fullest extent permitted by applicable law, Points & Miles Calculator and
 
 We reserve the right to revise or update these Terms of Service at any time. Changes will take effect immediately upon publication on this page. 
 
-If you have questions regarding these terms, please consult our [Contact page](/en/contact/) or email creator peter at **mayday0064@gmail.com**.
+If you have questions regarding these terms, please consult our [Contact page](/en/contact/) or email creator Peter at **mayday0064@gmail.com**.

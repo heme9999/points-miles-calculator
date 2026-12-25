@@ -1,8 +1,8 @@
 ---
-layout: base.njk
-title: 积分与现金：真实案例分析
-description: 通过真实的机票和酒店兑换案例，学习如何运用积分价值计算器做出最划算的决策。
-eyebrow: 里程账 · 案例分析
+layout: "base.njk"
+title: "积分与现金：真实案例分析"
+description: "通过机票和酒店兑换的示例测算，学习如何运用积分价值计算器做出最划算的决策。"
+eyebrow: "里程账 · 示例测算"
 schemaType: CollectionPage
 breadcrumbs:
   - name: "案例"
@@ -27,37 +27,67 @@ collectionItems:
 <h1>真实案例分析</h1>
 <p class="sub">纸上谈兵不如实战演练。看看在不同的典型场景下，如何用数字来证明一次兑换是否值得。</p>
 
+<div class="callout" style="margin: 1rem 0 1.5rem;">
+  <p style="margin: 0 0 0.6rem;"><strong>说明：</strong>以下每一篇都是<strong>示例测算</strong>：用明确标注的示例价格（现金票价、所需积分、税费，以及免度假村费、第五晚免费等权益）完整演示一次决策。这些数字不是实时报价，也不代表真实订单，目的是展示计算方法，方便你用自己日期的价格重复一遍。</p>
+  <p style="margin: 0 0 0.6rem;"><strong>怎么用：</strong>先看输入，跟着算一遍，再打开文中链接的计算器换成你自己的数字。多数示例结尾都给出结论，并说明什么情况下答案会相反，因为同一张奖励票在某个日期很划算，换个日期就可能不值。</p>
+  <p style="margin: 0;"><strong>从哪开始：</strong>刚接触单点价值的话，先看经济舱示例，再看酒店示例；两个家庭行程预算展示多次兑换如何累积到整趟旅行；最后两篇讲买分和转点加赠，这时购买或转点本身就是要做的决定。</p>
+</div>
+
 <div class="reads" style="border-top:none; padding-top:10px;">
-  <a class="item" href="/examples/points-vs-cash-economy-flight/">
-    <span>经济舱机票案例：积分还是现金？</span>
+  <a class="item" href="/examples/points-vs-cash-economy-flight/" style="align-items: flex-start;">
+    <div style="flex: 1; padding-right: 1.25rem;">
+      <span style="display: block; font-weight: 500; font-size: 1.05rem; line-height: 1.4; color: var(--paper);">经济舱机票案例：积分还是现金？</span>
+      <p style="margin: 0.35rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--muted);">350 美元的国内航班对比 15,000 积分加 5.60 美元税费，单点价值 2.30 美分，并说明什么情况下同样的算法会建议付现。</p>
+    </div>
     <span class="arrow">→</span>
   </a>
-  <a class="item" href="/examples/business-class-redemption-value/">
-    <span>商务舱兑换案例：探索超高性价比</span>
+  <a class="item" href="/examples/business-class-redemption-value/" style="align-items: flex-start;">
+    <div style="flex: 1; padding-right: 1.25rem;">
+      <span style="display: block; font-weight: 500; font-size: 1.05rem; line-height: 1.4; color: var(--paper);">商务舱兑换案例：探索超高性价比</span>
+      <p style="margin: 0.35rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--muted);">长途商务舱奖励票算出 6.07 美分/点，以及为什么改用你本来愿意支付的票价后，这个数字会缩水。</p>
+    </div>
     <span class="arrow">→</span>
   </a>
-  <a class="item" href="/examples/hotel-points-vs-cash/">
-    <span>酒店兑换案例：免除度假村费用的秘密</span>
+  <a class="item" href="/examples/hotel-points-vs-cash/" style="align-items: flex-start;">
+    <div style="flex: 1; padding-right: 1.25rem;">
+      <span style="display: block; font-weight: 500; font-size: 1.05rem; line-height: 1.4; color: var(--paper);">酒店兑换案例：免除度假村费用的秘密</span>
+      <p style="margin: 0.35rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--muted);">被免除的度假村费如何把酒店兑换价值提高到 1.40 美分/点，以及怎样录入费用才能保证比较公平。</p>
+    </div>
     <span class="arrow">→</span>
   </a>
-  <a class="item" href="/examples/usa-west-coast-family-trip-with-points/">
-    <span>家庭旅行案例：一家三口美国西海岸10天积分预算分析</span>
+  <a class="item" href="/examples/usa-west-coast-family-trip-with-points/" style="align-items: flex-start;">
+    <div style="flex: 1; padding-right: 1.25rem;">
+      <span style="display: block; font-weight: 500; font-size: 1.05rem; line-height: 1.4; color: var(--paper);">家庭旅行案例：一家三口美国西海岸10天积分预算分析</span>
+      <p style="margin: 0.35rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--muted);">一家三口的完整行程预算：机票用里程、酒店用积分，以及最终仍需支付的现金。</p>
+    </div>
     <span class="arrow">→</span>
   </a>
-  <a class="item" href="/examples/japan-7-day-family-trip-with-points/">
-    <span>短途出境案例：一家三口日本7天机票与酒店积分抵扣实测</span>
+  <a class="item" href="/examples/japan-7-day-family-trip-with-points/" style="align-items: flex-start;">
+    <div style="flex: 1; padding-right: 1.25rem;">
+      <span style="display: block; font-weight: 500; font-size: 1.05rem; line-height: 1.4; color: var(--paper);">短途出境案例：一家三口日本7天机票与酒店积分抵扣实测</span>
+      <p style="margin: 0.35rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--muted);">东京与京都三人行，分别比较机票和酒店的实际单点价值与直接付现。</p>
+    </div>
     <span class="arrow">→</span>
   </a>
-  <a class="item" href="/examples/hotel-fifth-night-free-calculation/">
-    <span>酒店免房案例：利用“住五付四”最大化积分价值</span>
+  <a class="item" href="/examples/hotel-fifth-night-free-calculation/" style="align-items: flex-start;">
+    <div style="flex: 1; padding-right: 1.25rem;">
+      <span style="display: block; font-weight: 500; font-size: 1.05rem; line-height: 1.4; color: var(--paper);">酒店免房案例：利用“住五付四”最大化积分价值</span>
+      <p style="margin: 0.35rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--muted);">同样的五晚住宿分别按有无第五晚免费计算，展示该权益如何把单点价值从 0.90 美分提高到 1.13 美分。</p>
+    </div>
     <span class="arrow">→</span>
   </a>
-  <a class="item" href="/examples/buy-points-100-percent-bonus/">
-    <span>官方买分案例：100% 加赠促销到底划算吗？</span>
+  <a class="item" href="/examples/buy-points-100-percent-bonus/" style="align-items: flex-start;">
+    <div style="flex: 1; padding-right: 1.25rem;">
+      <span style="display: block; font-weight: 500; font-size: 1.05rem; line-height: 1.4; color: var(--paper);">官方买分案例：100% 加赠促销到底划算吗？</span>
+      <p style="margin: 0.35rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--muted);">100% 加赠对每点购买成本的影响，以及兑换价值要达到多少才值得买分。</p>
+    </div>
     <span class="arrow">→</span>
   </a>
-  <a class="item" href="/examples/transfer-bonus-break-even/">
-    <span>转点加赠案例：限时加赠盈亏平衡分析</span>
+  <a class="item" href="/examples/transfer-bonus-break-even/" style="align-items: flex-start;">
+    <div style="flex: 1; padding-right: 1.25rem;">
+      <span style="display: block; font-weight: 500; font-size: 1.05rem; line-height: 1.4; color: var(--paper);">转点加赠案例：限时加赠盈亏平衡分析</span>
+      <p style="margin: 0.35rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--muted);">同一张奖励票在无加赠、20% 和 30% 加赠下分别为 3.92、4.70 和 5.00 美分/点，以及为什么不能只因有加赠就转点。</p>
+    </div>
     <span class="arrow">→</span>
   </a>
 </div>

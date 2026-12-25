@@ -38,6 +38,15 @@ If you are planning to book an international business class flight that costs $4
 
 Since your redemption value (3.80 CPP) is much higher than your purchase cost (1.50 CPP), buying the miles for $1,500 saves you $2,300. In this specific scenario, buying points is highly advantageous.
 
+## When the Same Offer Fails
+
+Now take the same 1.50¢ miles and an economy ticket. The cash fare is $420, or 30,000 miles plus $30 in taxes.
+
+*   **Redemption Value:** ($420 - $30) / 30,000 × 100 = **1.30 CPP**
+*   **Real cost using bought miles:** 30,000 × 1.50¢ + $30 = **$480**
+
+You would pay $480 for a ticket that sells for $420. The 100% bonus is identical in both cases; only the redemption changed. That is why the size of the bonus alone cannot tell you whether to buy.
+
 ## Key Risks to Consider
  
 *   **Award Availability:** Avoid buying points speculatively. Ensure the exact flight or hotel room you want is available for award booking *before* you make the purchase.

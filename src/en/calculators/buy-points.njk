@@ -8,6 +8,15 @@ breadcrumbs:
   - name: Calculators
     url: /en/calculators/
   - name: Buy Points Calculator
+faqItems:
+  - question: "Is buying points with a 100% bonus worth it?"
+    answer: "Only when you can redeem the points for more than they cost. If a program sells points at 3.0 cents and runs a 100% bonus, your cost is 1.5 cents per point, so the award you book must save you more than 1.5 cents per point after taxes and fees."
+  - question: "How do I calculate the cost per point of a purchase?"
+    answer: "Add the purchase price, any taxes and any processing or currency fees, then divide by the total points you receive, including the bonus. The calculator above does this and shows the result in cents per point."
+  - question: "Should I buy points to top off an award?"
+    answer: "Topping off is the most common case where buying makes sense. Buying a small number of points to complete a high-value award you have already found is usually far cheaper than paying the cash fare."
+  - question: "Do purchased points count toward elite status?"
+    answer: "Generally no. Purchased points and miles normally do not count as qualifying activity for elite status in airline or hotel programs."
 ---
 <h1>Is Buying Points Worth It? Calculator</h1>
 <p class="sub">Tempted by a "Buy Points with a 100% Bonus" promotion? This calculator reveals the true Cost per Point (CPP) and compares it against your target redemption value.</p>
@@ -135,6 +144,24 @@ breadcrumbs:
     <span class="formula-name">Purchase Cost per Point =</span>
     <span class="formula-expression">Total Cash Spent ÷ Final Points Received</span>
   </div>
+
+  <h2>Worked Example 1: Topping Off an Award</h2>
+  <p><em>Illustrative numbers, not a live promotion.</em> You have 52,000 miles and need 60,000 for a business-class seat with a $2,800 cash fare and $120 in award taxes. The program sells 8,000 miles for $280 (3.5¢ each) and is running a 50% bonus, so you need at least 5,334 base miles. Rounded to the program's 1,000-mile steps, you buy 6,000 base miles for $210 and receive 9,000.</p>
+  <ul>
+    <li><strong>Purchase cost per point:</strong> $210 ÷ 9,000 = 2.33¢</li>
+    <li><strong>Total cash for the award:</strong> $210 + $120 = $330</li>
+    <li><strong>Cash you avoid:</strong> $2,800 − $330 = $2,470</li>
+  </ul>
+  <p>Even though 2.33¢ is well above any baseline, the purchase unlocks an award worth far more, so buying is clearly right. To check the 2.33¢ purchase cost, enter 6,000 base points, $210 and a 50% bonus in the calculator above. Leave the target redemption fields empty for a top-off: the calculator does not know about the 52,000 miles you already hold, so it would treat all 60,000 as purchased and report a shortfall.</p>
+
+  <h2>Worked Example 2: A Speculative Purchase</h2>
+  <p><em>Illustrative.</em> A hotel program offers a 100% bonus: 40,000 base points for $400 become 80,000 points, a cost of 0.50¢ per point. You have no stay booked, and the program's points are typically worth about 0.5¢–0.7¢. The calculator shows a margin of only 0 to 0.2¢ per point, before the risk that award prices rise, a free night costs more than expected, or the points sit unused. With no specific stay, the recommendation is to skip the promotion; with a confirmed stay priced at 40,000 points a night and a $350 cash rate, the same points would be worth 0.88¢ each and the purchase would make sense.</p>
+
+  <h2>Frequently Asked Questions</h2>
+  {% for faq in faqItems %}
+  <h3>{{ faq.question }}</h3>
+  <p>{{ faq.answer }}</p>
+  {% endfor %}
 
   <h2>Related Guides & Tools</h2>
   <ul>

@@ -3,52 +3,51 @@ layout: base.njk
 title: Citi ThankYou Points (TYP) Value & Strategy Guide
 description: Maximize your Citi ThankYou Points. Explore the best international transfer partners like EVA Air and Turkish Airlines to get outsized value.
 schemaType: Article
+datePublished: "2026-08-14"
 eyebrow: Valuations
 breadcrumbs:
   - name: Points Valuations
     url: /en/values/
-  - name: Citi TYP
+  - name: Citi ThankYou Points
 ---
 <h1>Citi ThankYou Points (TYP) Value & Strategy Guide</h1>
-<p class="lead">Citi ThankYou Points (TYP) is Citibank's flexible rewards currency. While it lacks a strong US domestic airline partner compared to Chase or Amex, TYP shines in international premium cabin redemptions through partners like EVA Air and Turkish Airlines.</p>
+<p class="lead">Citi ThankYou Points are only as valuable as the card they sit on. On a premium Strata card they transfer to most airline partners at 1:1; on a no-annual-fee card alone they transfer at a 30% worse ratio and are close to a 1¢ cash-back currency. Which side of that line your account sits on decides whether our 1.4¢ baseline applies to you.</p>
 
-<h2>What is Citi ThankYou Points (TYP)?</h2>
-<p>Citi ThankYou Points (TYP) is Citibank's flexible rewards currency. While it lacks a strong US domestic airline partner compared to Chase or Amex, TYP shines in international premium cabin redemptions through partners like EVA Air and Turkish Airlines. In this guide, we break down its estimated market value, popular redemption sweet spots, and the pitfalls you need to avoid.</p>
+<h2>Our Citi Baseline: 1.4¢ per Point</h2>
+<p>We value ThankYou Points at <strong>1.4¢ each</strong>. That is deliberately conservative, below the 1.7¢–1.95¢ range published by OMAAT and TPG, which assumes regular transfers to airline partners (see sources below). We use the lower figure because many Citi cardholders redeem for statement credits or gift cards, and because Citi has no transfer link to United, Delta or Southwest.</p>
 
-<h2>Benchmark Valuation (CPP)</h2>
-<div class="callout">
-  <strong>Editorial Disclaimer:</strong> Loyalty points and miles do not have a fixed, legal cash value. The valuations below are editorial estimates based on industry consensus and real-world redemption data.
+<h2>What Your Points Can Do, by Card</h2>
+<div class="responsive-table-wrapper">
+<table class="responsive-table" style="text-align: left;">
+  <thead><tr><th>Account setup</th><th>Best realistic use</th><th>Typical value</th></tr></thead>
+  <tbody>
+    <tr><td>No-annual-fee card only (e.g. Double Cash, Custom Cash)</td><td>Cash back or gift cards; most airline transfers drop to 1:0.7</td><td>About 1.0¢ or less</td></tr>
+    <tr><td>Strata Premier or Strata Elite</td><td>1:1 transfers to most airlines, including American AAdvantage, EVA Air, Turkish Airlines, Flying Blue, Avianca LifeMiles and Qatar Airways. Emirates is lower, at 1:0.8</td><td>1.4¢ baseline, 2¢+ on premium cabins</td></tr>
+    <tr><td>Both, combined in one ThankYou account</td><td>Earn on the no-fee card, transfer through the premium card</td><td>Same as premium card</td></tr>
+  </tbody>
+</table>
 </div>
-<p>Our baseline value for Citi ThankYou Points (TYP) is <strong>1.4¢ per point</strong> — deliberately conservative, below the 1.7¢–1.95¢ range published by OMAAT and TPG, which assumes strong transfer-partner redemptions (see sources below).</p>
-<p>When you actually redeem your points, the value you get (Cents Per Point, or CPP) will fall into one of three categories:</p>
-<ul>
-  <li><strong>Poor Redemptions (Below Baseline)</strong>: This usually happens when redeeming points for statement credits, merchandise (like Apple products), or off-peak economy flights that are already very cheap in cash.</li>
-  <li><strong>Standard Redemptions (At Baseline)</strong>: Redeeming for standard economy flights on popular dates or mid-tier business hotels. This is the most common use case.</li>
-  <li><strong>Outsized Value (Above Baseline)</strong>: Typically achieved when redeeming for international First or Business Class, extremely expensive last-minute flights, or ultra-luxury resorts. This is where the true power of points lies.</li>
-</ul>
+<p>The practical rule: if you hold a no-fee Citi card, the points are worth about a cent until you also hold a card that unlocks the better ratios.</p>
 
-<h2>Sweet Spots and Redemption Examples</h2>
-<p>Some of the most popular and lucrative ways to use Citi ThankYou Points (TYP) include:</p>
-<p><em>Transferring 1:1 to EVA Air Infinity MileageLands for transpacific Business Class, or transferring to Turkish Miles&Smiles for incredible domestic sweet spots.</em></p>
+<h2>Worked Example 1: EVA Air Business Class at 1:1</h2>
+<p><em>Illustrative numbers, not a live quote.</em> A one-way business-class seat between the US West Coast and Taipei prices at <strong>75,000 EVA miles plus $90</strong>. The cash fare is <strong>$3,200</strong>. Citi transfers to EVA at 1:1, so you need 75,000 ThankYou Points. CPP = ($3,200 − $90) ÷ 75,000 × 100 = <strong>4.15¢</strong>.</p>
+<p>Capital One transfers to EVA at 4:3, so the same seat costs 100,000 Capital One miles and yields 3.11¢ per mile. For EVA specifically, Citi points go a third further. <a href="/en/calculators/points-to-miles-converter/">Compare transfer ratios in the Points to Miles Converter →</a></p>
 
-<h3>How to verify your own redemption?</h3>
-<p>Never blindly trust online valuations. Before you book, verify the math yourself:</p>
-<ol>
-  <li>Find the <strong>real cash price</strong> you would actually be willing to pay for the flight or hotel.</li>
-  <li>Note the <strong>points required</strong> AND any <strong>cash taxes/fees</strong> you must pay.</li>
-  <li>Plug those numbers into our free tools:</li>
-</ol>
-<ul>
-  <li>👉 <a href="/en/calculators/cents-per-point/">CPP Calculator</a> (Quick value check)</li>
-  <li>👉 <a href="/en/calculators/points-vs-cash/">Advanced Points vs Cash Calculator</a> (Factors in hidden costs for a final verdict)</li>
-</ul>
-<p>If your calculated CPP is higher than the baseline value above, and you actually need the travel, you are getting a great deal.</p>
+<h2>Worked Example 2: Turkish Miles&amp;Smiles for a United Domestic Flight</h2>
+<p><em>Illustrative.</em> Turkish Airlines prices United-operated domestic flights at a flat partner rate. It used to be 10,000 miles one-way in economy; reports after the latest increase put it at <strong>15,000 miles</strong>. Suppose a transcontinental seat costs 15,000 Turkish miles plus $5.60 and the cash fare is <strong>$380</strong>. CPP = ($380 − $5.60) ÷ 15,000 × 100 = <strong>2.50¢</strong>, down from 3.74¢ at the old price. Partner pricing and availability change often, and Turkish award seats can be hard to ticket online, so confirm the seat by phone or online before you transfer.</p>
 
-<h2>Risks and Pitfalls</h2>
+<h2>Worked Example 3: When Cash Back Wins</h2>
+<p><em>Illustrative.</em> You have 50,000 points worth about <strong>$500</strong> as cash back. The only award you need is an economy flight costing 40,000 Flying Blue miles plus $120 against a $560 fare. CPP = ($560 − $120) ÷ 40,000 × 100 = <strong>1.10¢</strong>. That barely beats 1¢, and the transfer cannot be undone. A margin this thin is not worth the risk: take the cash, or keep the points for a better award.</p>
+<p>Open this example in the <a href="/en/calculators/points-vs-cash/?cash=560&points=40000&taxes=120&currency=USD">Points vs Cash Calculator</a>, which can also account for the miles a cash ticket would earn.</p>
+
+<h2>What a Typical Balance Is Worth</h2>
+<p>A balance of <strong>60,000 ThankYou Points</strong> is about $600 as cash back, $840 at our 1.4¢ baseline, and close to a one-way business-class seat to Asia on EVA (Example 1) if you hold a Strata Premier or Strata Elite card. If you hold only a no-fee card, plan on the $600 figure. When you compare Citi with Chase or Amex, compare these realistic outcomes for your own card setup rather than the published 1.7¢–1.95¢ valuations.</p>
+
+<h2>Citi-Specific Pitfalls</h2>
 <ul>
-  <li><strong>Devaluation Risk</strong>: Points are like currency that pays no interest and is subject to inflation. Airlines and hotels frequently devalue their programs. Our advice is to "Earn and Burn"—do not hoard points as a long-term investment.</li>
-  <li><strong>Phantom Availability</strong>: Seeing an award seat doesn't guarantee you can book it. Citi is notorious for IT issues and poor customer service. Furthermore, TYP removed its fixed-value travel portal redemption bonus, meaning you must utilize transfer partners to get good value.</li>
-  <li><strong>One-Way Transfers</strong>: If these are credit card points, transferring them to an airline or hotel is <strong>irreversible</strong>. Never transfer points until you have confirmed award availability. Use our <a href="/en/calculators/transfer-bonus/">Transfer Bonus Calculator</a> to transfer the exact right amount.</li>
+  <li><strong>Closing the premium card</strong>: points earned on a no-fee card drop back to the lower transfer ratios when you close the premium Strata card that unlocked better ones. Transfer or redeem first.</li>
+  <li><strong>Gaps in US domestic coverage</strong>: American AAdvantage and JetBlue are direct partners, but United, Delta and Southwest are not. United flights need a partner booking like Example 2.</li>
+  <li><strong>Transfers are one-way</strong>: ThankYou Points moved to EVA, Turkish or any other partner cannot be moved back, so hold the transfer until the seat is confirmed bookable.</li>
 </ul>
 
 <h2>Data Sources and Last Fact-Checked</h2>
