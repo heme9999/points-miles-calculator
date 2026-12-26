@@ -5,6 +5,12 @@
  * For example: 1.5 means 1.5¢ = $0.015 USD per point.
  * 
  * To convert to CNY / point: `(valueUsdCentsPerPoint / 100) * fxRate` (default fxRate = 7.0).
+ *
+ * `publishedRange` (airline programs) is the lowest and highest figure among the four published
+ * lists checked on the date below: The Points Guy (Dec 2026), Upgraded Points (Dec 2026),
+ * NerdWallet (Nov 2026) and One Mile at a Time (Sep 2026).
+ * Entries with valuationType "published_estimate" are not site baselines: their value is the
+ * median of those lists rounded to 0.1 cent, and they have no page under /values/.
  */
 
 const valuations = [
@@ -92,6 +98,7 @@ const valuations = [
     valuationType: "airline_miles",
     sourceName: "Editorial Benchmark",
     sourceUrl: "https://onemileatatime.com/guides/value-frequent-flyer-miles/",
+    publishedRange: [1.1, 1.5],
     lastVerified: "2026-12-05",
     notes: "No carrier fuel surcharges on partner awards; stopovers for 5,000 points.",
     isIllustrative: true
@@ -103,6 +110,7 @@ const valuations = [
     valuationType: "airline_miles",
     sourceName: "Editorial Benchmark",
     sourceUrl: "https://thepointsguy.com/loyalty-programs/monthly-valuations/",
+    publishedRange: [1.2, 1.35],
     lastVerified: "2026-12-05",
     notes: "Distance-based chart best for direct short-haul flights.",
     isIllustrative: true
@@ -114,8 +122,94 @@ const valuations = [
     valuationType: "airline_miles",
     sourceName: "Editorial Benchmark",
     sourceUrl: "https://thepointsguy.com/loyalty-programs/monthly-valuations/",
+    publishedRange: [1.2, 1.3],
     lastVerified: "2026-12-05",
     notes: "Dynamic pricing on United flights; 1:1 transfers from Chase Ultimate Rewards.",
+    isIllustrative: true
+  },
+  // Airline programs without a valuation page of their own
+  {
+    programId: "asia_miles",
+    programName: "Cathay Pacific Asia Miles",
+    valueUsdCentsPerPoint: 1.3,
+    valuationType: "published_estimate",
+    sourceName: "Median of published lists",
+    sourceUrl: "/en/calculators/points-to-dollars/#airline-mile-values",
+    publishedRange: [1.2, 1.3],
+    lastVerified: "2026-12-26",
+    notes: "TPG 1.3, Upgraded Points 1.3, One Mile at a Time 1.2; not covered by NerdWallet.",
+    isIllustrative: true
+  },
+  {
+    programId: "delta",
+    programName: "Delta SkyMiles",
+    valueUsdCentsPerPoint: 1.2,
+    valuationType: "published_estimate",
+    sourceName: "Median of published lists",
+    sourceUrl: "/en/calculators/points-to-dollars/#airline-mile-values",
+    publishedRange: [1.0, 1.2],
+    lastVerified: "2026-12-26",
+    notes: "TPG 1.2, Upgraded Points 1.2, One Mile at a Time 1.1, NerdWallet 1.0.",
+    isIllustrative: true
+  },
+  {
+    programId: "american",
+    programName: "American Airlines AAdvantage",
+    valueUsdCentsPerPoint: 1.5,
+    valuationType: "published_estimate",
+    sourceName: "Median of published lists",
+    sourceUrl: "/en/calculators/points-to-dollars/#airline-mile-values",
+    publishedRange: [1.4, 1.9],
+    lastVerified: "2026-12-26",
+    notes: "TPG 1.45, Upgraded Points 1.4, One Mile at a Time 1.5, NerdWallet 1.9.",
+    isIllustrative: true
+  },
+  {
+    programId: "atmos",
+    programName: "Alaska / Hawaiian Atmos Rewards",
+    valueUsdCentsPerPoint: 1.6,
+    valuationType: "published_estimate",
+    sourceName: "Median of published lists",
+    sourceUrl: "/en/calculators/points-to-dollars/#airline-mile-values",
+    publishedRange: [1.5, 1.8],
+    lastVerified: "2026-12-26",
+    notes: "TPG 1.6, Upgraded Points 1.6, One Mile at a Time 1.5, NerdWallet 1.8. HawaiianMiles and Mileage Plan merged into Atmos Rewards on 2025-10-01.",
+    isIllustrative: true
+  },
+  {
+    programId: "southwest",
+    programName: "Southwest Rapid Rewards",
+    valueUsdCentsPerPoint: 1.3,
+    valuationType: "published_estimate",
+    sourceName: "Median of published lists",
+    sourceUrl: "/en/calculators/points-to-dollars/#airline-mile-values",
+    publishedRange: [1.2, 1.4],
+    lastVerified: "2026-12-26",
+    notes: "TPG 1.25, Upgraded Points 1.3, One Mile at a Time 1.2, NerdWallet 1.4.",
+    isIllustrative: true
+  },
+  {
+    programId: "jetblue",
+    programName: "JetBlue TrueBlue",
+    valueUsdCentsPerPoint: 1.3,
+    valuationType: "published_estimate",
+    sourceName: "Median of published lists",
+    sourceUrl: "/en/calculators/points-to-dollars/#airline-mile-values",
+    publishedRange: [1.3, 1.4],
+    lastVerified: "2026-12-26",
+    notes: "TPG 1.35, Upgraded Points 1.3, One Mile at a Time 1.3, NerdWallet 1.4.",
+    isIllustrative: true
+  },
+  {
+    programId: "frontier",
+    programName: "Frontier Miles",
+    valueUsdCentsPerPoint: 1.2,
+    valuationType: "published_estimate",
+    sourceName: "Median of published lists",
+    sourceUrl: "/en/calculators/points-to-dollars/#airline-mile-values",
+    publishedRange: [1.1, 1.3],
+    lastVerified: "2026-12-26",
+    notes: "TPG 1.3, Upgraded Points 1.1; not covered by NerdWallet or One Mile at a Time.",
     isIllustrative: true
   },
   // Benchmark scenarios for general calculators

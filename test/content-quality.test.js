@@ -125,6 +125,104 @@ test('Stated baselines and directory tables match src/_data/valuations.js in bot
   }
 });
 
+test('Points to dollars (EN): chart, program tables and calculator agree with valuations.js', () => {
+  const url = '/en/calculators/points-to-dollars/';
+  const { html } = page(url);
+  const doc = new JSDOM(html).window.document;
+  const num = (t) => Number(t.replace(/[^\d.]/g, ''));
+  // Exactly how the page must print an amount: "$6", "$37.50", "$1,200".
+  const usd = (points, cents) => {
+    const cts = Math.round(points * cents);
+    const whole = Math.floor(cts / 100).toString().replace(/\B(?=(\d{3})+$)/g, ',');
+    return `$${whole}${cts % 100 ? `.${String(cts % 100).padStart(2, '0')}` : ''}`;
+  };
+  const tableAfter = (id) => {
+    let el = doc.getElementById(id);
+    while (el && !el.querySelector('table')) el = el.nextElementSibling;
+    assert.ok(el, `no table after #${id}`);
+    return {
+      head: [...el.querySelectorAll('thead th')].map((c) => c.textContent.trim()),
+      rows: [...el.querySelectorAll('tbody tr')].map((r) => [...r.children].map((c) => c.textContent.trim())),
+    };
+  };
+
+  const chart = tableAfter('conversion-chart');
+  assert.deepStrictEqual(chart.head.slice(1), ['@ 0.6¢', '@ 1.2¢', '@ 1.5¢', '@ 2.0¢']);
+  assert.deepStrictEqual(chart.rows.map((r) => r[0]), ['1,000', '1,500', '2,000', '2,500', '5,000', '8,000', '10,000', '15,000',
+    '20,000', '25,000', '30,000', '40,000', '50,000', '60,000', '80,000', '100,000']);
+  for (const row of chart.rows) {
+    assert.deepStrictEqual(row.slice(1), [0.6, 1.2, 1.5, 2].map((c) => usd(num(row[0]), c)), `${row[0]} miles`);
+  }
+
+  const byName = (name) => {
+    const entry = valuations.find((v) => v.programName === name);
+    assert.ok(entry, `no valuation called ${name}`);
+    return entry;
+  };
+  const checkPrograms = (id, count) => {
+    const { head, rows } = tableAfter(id);
+    assert.deepStrictEqual(head.slice(2, 5).map(num), [1000, 10000, 50000]);
+    assert.strictEqual(rows.length, count);
+    assert.strictEqual(new Set(rows.map((r) => r[0])).size, count, `${id} has a duplicate row`);
+    for (const row of rows) {
+      const entry = byName(row[0]);
+      assert.strictEqual(num(row[1]), entry.valueUsdCentsPerPoint, row[0]);
+      assert.deepStrictEqual(row.slice(2, 5), [1000, 10000, 50000].map((n) => usd(n, entry.valueUsdCentsPerPoint)), row[0]);
+    }
+    return rows;
+  };
+  const airlines = checkPrograms('airline-mile-values', 10);
+  checkPrograms('bank-hotel-point-values', 7);
+
+  for (const row of airlines) {
+    const { valueUsdCentsPerPoint: v, publishedRange: [lo, hi] } = byName(row[0]);
+    assert.deepStrictEqual(row[5].split('–').map(num), [lo, hi], `${row[0]} range`);
+    assert.ok(v >= lo && v <= hi, `${row[0]}: ${v} is outside ${lo}-${hi}`);
+  }
+  const cents = airlines.map((r) => num(r[1]));
+  assert.ok(doc.querySelector('.direct-answer').textContent
+    .includes(`10,000 airline miles are worth about ${usd(10000, Math.min(...cents))} to ${usd(10000, Math.max(...cents))} `));
+
+  const { valueUsdCentsPerPoint: frontier } = valuations.find((v) => v.programId === 'frontier');
+  const { valueUsdCentsPerPoint: atmos } = valuations.find((v) => v.programId === 'atmos');
+  const text = mainText(html);
+  assert.ok(text.includes(`15,000 Frontier miles is 15 × ${usd(1000, frontier)} = ${usd(15000, frontier)}.`));
+  assert.ok(text.includes(`2,500 Atmos points, worth about ${usd(2500, atmos)} toward flights`));
+
+  // Every airline in the table can be picked in the calculator and starts at the same value.
+  const run = (query) => {
+    const dom = new JSDOM(html, { runScripts: 'dangerously', url: `http://localhost${url}${query}` });
+    const get = (id) => dom.window.document.getElementById(id);
+    const out = { cpp: get('cppValue').value, total: get('dollarValue').textContent, selected: get('airlineProgram').value };
+    dom.window.close();
+    return out;
+  };
+  const options = [...doc.querySelectorAll('#airlineProgram option')].map((o) => o.value).filter((v) => v !== 'custom');
+  const idOf = (option) => (option === 'asiamiles' ? 'asia_miles' : option);
+  assert.deepStrictEqual(options.map(idOf), airlines.map((r) => byName(r[0]).programId), 'dropdown and table list the same airlines in the same order');
+  for (const option of options) {
+    const { valueUsdCentsPerPoint: v, valuationType } = valuations.find((e) => e.programId === idOf(option));
+    const total = usd(Math.round(52000 * v / 100) * 100, 1);
+    assert.deepStrictEqual(run(`?program=${option}&miles=52000`), { cpp: String(v), total, selected: option });
+
+    // Same result when the reader picks it by hand, and the badge matches the kind of figure.
+    const dom = new JSDOM(html, { runScripts: 'dangerously', url: `http://localhost${url}` });
+    const get = (id) => dom.window.document.getElementById(id);
+    get('totalPoints').value = '52000';
+    get('airlineProgram').value = option;
+    get('airlineProgram').dispatchEvent(new dom.window.Event('change'));
+    assert.strictEqual(get('dollarValue').textContent, total, option);
+    assert.ok(get('explain').textContent.includes(`Estimated travel value: ${total}.`), option);
+    assert.strictEqual(get('metaValuationType').textContent, valuationType === 'published_estimate' ? 'Published Estimate' : 'Editorial Benchmark', option);
+    dom.window.close();
+  }
+  assert.deepStrictEqual(run('?stateVersion=2&miles=2500&valuationSourceUnit=USD_CENTS_PER_MILE&valuationSourceValue=1.7&program=atmos'),
+    { cpp: '1.7', total: '$42.50', selected: 'atmos' });
+  assert.strictEqual(run('?miles=2500').total, '$37.50');
+  assert.strictEqual(run('?miles=1000&cpp=1.4').total, '$14');
+  assert.strictEqual(run('?miles=123456&cpp=1.35').total, '$1,667');
+});
+
 test('Prefilled calculator links that carry a cash amount also state the currency', () => {
   for (const { url, html } of pages) {
     for (const [, href] of mainHtml(html).matchAll(/href="([^"]*\/calculators\/[^"]*\?[^"]*)"/g)) {

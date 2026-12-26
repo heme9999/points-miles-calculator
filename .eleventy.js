@@ -69,6 +69,23 @@ module.exports = function(eleventyConfig) {
     return lang === "zh" ? `${m[1]}年${Number(m[2])}月` : `${MONTHS_EN[Number(m[2]) - 1]} ${m[1]}`;
   });
 
+  // {{ valuations | valuation("united") }} -> the entry; a typo fails the build instead of printing nothing.
+  eleventyConfig.addFilter("valuation", function(list, programId) {
+    const entry = list.find((v) => v.programId === programId);
+    if (!entry) throw new Error(`valuations.js has no entry ${programId}`);
+    return entry;
+  });
+
+  // Points balance at a cents-per-point value: 2500, 1.5 -> "$37.50"; 10000, 1.2 -> "$120"
+  eleventyConfig.addFilter("pointsToUsd", function(points, cents) {
+    const usd = Math.round(points * cents) / 100;
+    const digits = Number.isInteger(usd) ? 0 : 2;
+    return "$" + usd.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  });
+  // 1 -> "1.0¢", 1.35 -> "1.35¢"
+  eleventyConfig.addFilter("centsText", (n) => (Number.isInteger(n) ? n.toFixed(1) : String(n)) + "¢");
+  eleventyConfig.addFilter("thousands", (n) => Number(n).toLocaleString("en-US"));
+
   // Pass through files
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy({

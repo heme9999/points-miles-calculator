@@ -1190,7 +1190,7 @@ test('Miles to Dollars Calculator Targeted Regression: Chase-Hyatt 2-step formul
     const enPresetPts = Array.from(enDom.window.document.querySelectorAll('.btn-balance-preset')).map(b => b.getAttribute('data-points'));
     const zhPresetPts = Array.from(zhDom.window.document.querySelectorAll('.btn-balance-preset')).map(b => b.getAttribute('data-points'));
 
-    assert.deepStrictEqual(enPresetPts, expectedPoints, 'EN preset buttons must include all 7 target query points');
+    assert.deepStrictEqual(enPresetPts, [...expectedPoints.slice(0, 3), '15000', ...expectedPoints.slice(3)], 'EN preset buttons must include the 7 target query points plus 15,000');
     assert.deepStrictEqual(zhPresetPts, expectedPoints, 'ZH preset buttons must include all 7 target query points');
   });
 

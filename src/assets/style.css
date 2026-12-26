@@ -1132,6 +1132,20 @@ h3 + .faq, h2 + .faq {
 .responsive-table a {
   color: #1d4ed8;
 }
+@media (max-width: 480px) {
+  .responsive-table.fit-mobile {
+    min-width: 0;
+    font-size: 0.8rem;
+  }
+  .responsive-table.fit-mobile th,
+  .responsive-table.fit-mobile td {
+    padding: 9px 5px;
+  }
+  .responsive-table.fit-mobile th {
+    font-size: 0.68rem;
+    letter-spacing: 0;
+  }
+}
 
 /* Case Study Callout Box */
 .case-card {
